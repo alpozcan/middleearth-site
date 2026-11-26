@@ -51,7 +51,7 @@
 
   <main>
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: 15 November 2026</p>
+    <p class="updated">Last updated: Version 3.3</p>
 
     <h2>Overview</h2>
     <p>Middle-earth Explorer ("the app") is an unofficial fan app for iPhone and iPad made by one independent developer, Alp Ozcan ("I", "me"). This policy covers version 3.3 of the app. It explains what data the app handles, who receives it, why, how long it is kept and how you can say no.</p>
@@ -110,6 +110,18 @@
 
     <h2>Usage Analytics (TelemetryDeck)</h2>
     <p><strong>What:</strong> When "Share usage analytics" is on, the app sends TelemetryDeck short signals such as "a screen was viewed", "a map marker was tapped", "the paywall was shown" or "a purchase finished", with a few details like the screen or content type, the app version, iOS version, device model, language and region, and which App Store product page you installed from. Purchase signals include the plan (monthly or yearly), never payment details.</p>
+    <p><strong>Sent with every signal:</strong> from version 3.3, each signal carries the same basic context:</p>
+    <ul>
+      <li>a random session ID, which is never stored and changes each time you open the app;</li>
+      <li>the app version, build and environment (for example, App Store or test build);</li>
+      <li>the device class (iPhone or iPad);</li>
+      <li>your language and region;</li>
+      <li>your text-size range, and whether the app is in light or dark mode;</li>
+      <li>whether VoiceOver is on, used only to improve accessibility;</li>
+      <li>the state of your consent switches in <strong>Profile &gt; Privacy</strong>;</li>
+      <li>your subscription state: not subscribed, trial, active, grace period or expired. This never includes purchase IDs, amounts or your Apple ID.</li>
+    </ul>
+    <p>All of these values are codes and counts. They are never free text, names, searches or places.</p>
     <p><strong>Identifier:</strong> Signals carry a random identifier created for this app on your device. TelemetryDeck hashes it again before storing it. It is not your Apple ID, your advertising identifier or anything that names you.</p>
     <p><strong>Why:</strong> To learn which features people use and where the app is confusing, so I can improve it. The legal basis is my legitimate interest in running and improving the app. You can object at any time with the switch.</p>
     <p><strong>Where:</strong> TelemetryDeck is based in Germany and stores data in the EU.</p>
@@ -117,7 +129,7 @@
     <p><strong>How to stop:</strong> Turn off <strong>Profile &gt; Privacy &gt; Share usage analytics</strong>. TelemetryDeck stops at once and is not started at the next launch. The same switch also stops purchase records to RevenueCat: the app stops reporting purchases at once, and RevenueCat stops completely the next time the app starts (see below).</p>
 
     <h2>Crash Reports (Sentry)</h2>
-    <p><strong>What:</strong> When "Send crash reports" is on and the app crashes or hits an unexpected error, it sends Sentry a technical report: the error and stack trace, the device model, iOS or iPadOS version, app version, memory and performance measurements, and a short trail of the screens and actions just before the problem (for example "opened the Events tab"). The trail never includes what you typed, your location or your name. When a third-party service the app reads from (such as an event listings or film database service) refuses a request, the report also includes the first 64 characters of that service's error message, for example "Access denied", with any keys, tokens and web addresses removed. Reports carry a random installation identifier.</p>
+    <p><strong>What:</strong> When "Send crash reports" is on and the app crashes or hits an unexpected error, it sends Sentry a technical report: the error and stack trace, the device model, iOS or iPadOS version, app version, memory and performance measurements, and a short trail of the screens and actions just before the problem (for example "opened the Events tab"). From version 3.3 the trail uses the same event names as usage analytics, without personal data. The trail never includes what you typed, your location or your name. When a third-party service the app reads from (such as an event listings or film database service) refuses a request, the report also includes the first 64 characters of that service's error message, for example "Access denied", with any keys, tokens and web addresses removed. Reports carry a random installation identifier.</p>
     <p>When the switch is on, the app also sends Sentry performance measurements for about one in five screen visits: how long the screen takes to appear, how smoothly it draws (slow and frozen frames) and how long the app took to start. These carry the screen's name and timings only, never what you typed, your location or your name. If the app stops responding for two seconds or more, it sends a report like a crash report, so I can find what blocked it.</p>
     <p><strong>Why:</strong> To find and fix crashes. The legal basis is my legitimate interest in keeping the app working. You can object at any time with the switch.</p>
     <p><strong>Where:</strong> Sentry stores these reports in its EU region (Germany).</p>
@@ -143,7 +155,7 @@
     <p>Each service handles these requests under its own privacy policy.</p>
 
     <h2>Purchases (Apple)</h2>
-    <p>Fellowship+ is sold through the App Store using Apple's StoreKit. Apple handles the payment and your Apple ID. I never see your name, email or payment details. The app asks Apple whether you have an active subscription so it can unlock features. With analytics on, the app records that a purchase started, finished, failed or was restored, and which plan it was.</p>
+    <p>Fellowship+ is sold through the App Store using Apple's StoreKit. Apple handles the payment and your Apple ID. I never see your name, email or payment details. The app reads your subscription status from Apple (StoreKit) to show the right state and unlock features. With analytics on, the only thing it sends about that is the state described under "Usage Analytics (TelemetryDeck)": not subscribed, trial, active, grace period or expired. With analytics on, the app records that a purchase started, finished, failed or was restored, and which plan it was.</p>
 
     <h2>Purchase Records (RevenueCat)</h2>
     <p><strong>What:</strong> From version 3.1, when "Share usage analytics" is on, the app tells RevenueCat about your Fellowship+ purchases after Apple has completed them: the plan, its price and currency, the purchase and renewal dates, and Apple's signed record of the transaction. RevenueCat also receives a random identifier it creates for this app, Apple's identifier for vendors (identifierForVendor: an identifier Apple gives my apps on your device, which changes when you remove all of them; it is not the advertising identifier), the app and iOS versions, and your approximate country from your IP address. It never receives your name, email, Apple ID or payment details: Apple handles the payment.</p>
