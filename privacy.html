@@ -113,12 +113,13 @@
     <p><strong>Sent with every signal:</strong> from version 3.3, each signal carries the same basic context:</p>
     <ul>
       <li>a random session ID, which is never stored and changes each time you open the app;</li>
-      <li>the app version, build and environment (for example, App Store or test build);</li>
-      <li>the device class (iPhone or iPad);</li>
+      <li>the app version, build and environment (for example, App Store or test build), and the iOS or iPadOS version;</li>
+      <li>the device class (iPhone, iPad, or a wide iPhone such as iPhone Duo);</li>
       <li>your language and region;</li>
       <li>your text-size range, and whether the app is in light or dark mode;</li>
       <li>the state of your consent switches in <strong>Profile &gt; Privacy</strong>;</li>
-      <li>your subscription state: not subscribed, trial, active, grace period or expired. This never includes purchase IDs, amounts or your Apple ID.</li>
+      <li>your subscription state: not subscribed, trial, active, grace period, billing retry or expired. This never includes purchase IDs, amounts or your Apple ID;</li>
+      <li>which version of the map's drawing method your device uses, when a map performance test is running.</li>
     </ul>
     <p>All of these values are codes and counts. They are never free text, names, searches or places.</p>
     <p><strong>Identifier:</strong> Signals carry a random identifier created for this app on your device. TelemetryDeck hashes it again before storing it. It is not your Apple ID, your advertising identifier or anything that names you.</p>
