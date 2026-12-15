@@ -139,7 +139,7 @@ def build_og() -> None:
     canvas.alpha_composite(icon, (676, 118))
 
     title = font(SERIF_CANDIDATES, 66)
-    tagline = font(SERIF_ITALIC_CANDIDATES, 30)
+    tagline = font(SERIF_ITALIC_CANDIDATES, 27)  # the Spanish line is the longest; keeps a margin at 1200px
     d = ImageDraw.Draw(canvas)
     d.text((676, 290), "Middle-earth", font=title, fill=PARCHMENT)
     d.text((676, 366), "Explorer", font=title, fill=PARCHMENT)
