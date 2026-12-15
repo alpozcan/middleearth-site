@@ -1,63 +1,39 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Support — Middle-earth Explorer</title>
-  <style>
-    :root { --gold: #c9a84c; --parchment: #f5f0e1; --bg: #1a1510; }
-    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
-    body {
-      font-family: 'Georgia', 'Times New Roman', serif;
-      background: var(--bg); color: var(--parchment);
-      line-height: 1.8; -webkit-font-smoothing: antialiased;
-    }
-    a { color: var(--gold); text-decoration: none; }
-    a:hover { color: var(--parchment); }
-    nav {
-      position: fixed; top: 0; width: 100%; z-index: 100;
-      background: rgba(26, 21, 16, 0.92); backdrop-filter: blur(12px);
-      border-bottom: 1px solid rgba(201, 168, 76, 0.15);
-      padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center;
-    }
-    nav .logo { font-size: 1.1rem; font-weight: bold; color: var(--gold); letter-spacing: 0.05em; }
-    nav .links { display: flex; gap: 1.5rem; font-size: 0.9rem; }
-    nav .links a { color: var(--parchment); opacity: 0.7; transition: opacity 0.2s; }
-    nav .links a:hover { opacity: 1; }
-    main {
-      max-width: 700px; margin: 0 auto; padding: 7rem 2rem 4rem;
-    }
-    h1 { font-size: 2rem; color: var(--gold); font-weight: normal; margin-bottom: 2rem; }
-    h2 { font-size: 1.2rem; color: var(--gold); font-weight: normal; margin: 2rem 0 0.75rem; }
-    p, li { font-size: 0.95rem; opacity: 0.8; margin-bottom: 1rem; }
-    ul { padding-left: 1.5rem; }
-    .contact-box {
-      background: rgba(201, 168, 76, 0.06);
-      border: 1px solid rgba(201, 168, 76, 0.15);
-      border-radius: 12px; padding: 2rem; margin: 2rem 0;
-      text-align: center;
-    }
-    .contact-box a {
-      font-size: 1.1rem;
-    }
-    footer {
-      text-align: center; padding: 3rem 2rem;
-      border-top: 1px solid rgba(201, 168, 76, 0.1);
-      font-size: 0.85rem; opacity: 0.5;
-    }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support | Middle-earth Explorer</title>
+  <meta name="description" content="Answers to common questions about Middle-earth Explorer, and how to get in touch.">
+  <link rel="canonical" href="https://alpozcan.github.io/middleearth-site/support.html">
+  <meta name="theme-color" content="#1a1510">
+  <meta name="color-scheme" content="dark">
+  <meta name="apple-itunes-app" content="app-id=6759880971">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/icon-32.png">
+  <link rel="apple-touch-icon" href="assets/img/icon-180.png">
+  <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-  <nav>
-    <a class="logo" href="index.html">Middle-earth Explorer</a>
-    <div class="links">
-      <a href="index.html">Home</a>
-      <a href="privacy.html">Privacy</a>
-      <a href="support.html">Support</a>
-    </div>
-  </nav>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <main>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="./" aria-label="Middle-earth Explorer, home">
+        <img src="assets/img/icon-64.png" width="32" height="32" alt="">
+        <span>Middle-earth Explorer</span>
+      </a>
+      <nav aria-label="Main">
+        <ul class="menu">
+          <li><a href="./">Home</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="support.html" aria-current="page">Support</a></li>
+        </ul>
+      </nav>
+      <a class="btn" href="https://apps.apple.com/app/id6759880971?ct=site-en-support" data-ct="site-en-support">Get the app</a>
+    </div>
+  </header>
+
+  <main id="main" class="doc">
     <h1>Support</h1>
 
     <h2>Frequently Asked Questions</h2>
@@ -84,8 +60,19 @@
     </div>
   </main>
 
-  <footer>
-    <p>&copy; 2025 Alp Ozcan. All rights reserved.</p>
+  <footer class="site-footer">
+    <div class="wrap">
+      <ul class="foot-links">
+        <li><a href="./">Home</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="mailto:hi@alp.me">hi@alp.me</a></li>
+      </ul>
+      <div class="legal">
+        <p>Middle-earth Explorer is an unofficial fan app. It is not affiliated with, endorsed or sponsored by the Tolkien Estate, Middle-earth Enterprises, Amazon or Warner Bros. All names and marks belong to their owners.</p>
+        <p>&copy; 2025–2026 Alp Ozcan. All rights reserved.</p>
+      </div>
+    </div>
   </footer>
+  <script src="assets/app-store.js" defer></script>
 </body>
 </html>
