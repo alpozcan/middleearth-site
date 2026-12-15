@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://alpozcan.github.io/middleearth-site/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alpozcan.github.io/middleearth-site/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://alpozcan.github.io/middleearth-site/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://alpozcan.github.io/middleearth-site/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alpozcan.github.io/middleearth-site/"/>
+  </url>
+  <url>
+    <loc>https://alpozcan.github.io/middleearth-site/de/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alpozcan.github.io/middleearth-site/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://alpozcan.github.io/middleearth-site/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://alpozcan.github.io/middleearth-site/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alpozcan.github.io/middleearth-site/"/>
+  </url>
+  <url>
+    <loc>https://alpozcan.github.io/middleearth-site/es/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alpozcan.github.io/middleearth-site/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://alpozcan.github.io/middleearth-site/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://alpozcan.github.io/middleearth-site/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alpozcan.github.io/middleearth-site/"/>
+  </url>
+  <url>
+    <loc>https://alpozcan.github.io/middleearth-site/privacy.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://alpozcan.github.io/middleearth-site/support.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+</urlset>

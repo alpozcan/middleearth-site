@@ -1,0 +1,8 @@
+# Pages project site: crawlers read robots.txt only at the host root (alpozcan.github.io/robots.txt),
+# so this file applies once the site moves to its own domain. Submit the sitemap in Search Console until then.
+User-agent: *
+Allow: /
+Disallow: /tools/
+Disallow: /review/
+
+Sitemap: https://alpozcan.github.io/middleearth-site/sitemap.xml
