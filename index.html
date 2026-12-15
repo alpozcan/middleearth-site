@@ -1,213 +1,367 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Middle-earth Explorer — Interactive Tolkien Map & Timeline</title>
-  <meta name="description" content="Explore Middle-earth with an interactive map, 90+ events, 10 quest timelines, and 26 character profiles. Free to download, works offline, no tracking.">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Middle-earth Explorer: Tolkien's world on iPhone and iPad</title>
+  <meta name="description" content="Your companion to Tolkien's world, from the First Age to the end of the Third. An interactive map with 50+ locations, 90+ events, every journey stop by stop, and the new season without spoilers. Free on the App Store.">
   <link rel="canonical" href="https://alpozcan.github.io/middleearth-site/">
-  <style>
-    :root {
-      --gold: #c9a84c;
-      --gold-dim: #a68a3e;
-      --parchment: #f5f0e1;
-      --ink: #2c2416;
-      --ink-light: #5a4d3a;
-      --brown: #3e3225;
-      --brown-light: #6b5d4f;
-      --bg: #1a1510;
-    }
-    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      font-family: 'Georgia', 'Times New Roman', serif;
-      background: var(--bg);
-      color: var(--parchment);
-      line-height: 1.7;
-      -webkit-font-smoothing: antialiased;
-    }
-    a { color: var(--gold); text-decoration: none; }
-    a:hover { color: var(--parchment); }
-
-    /* Nav */
-    nav {
-      position: fixed; top: 0; width: 100%; z-index: 100;
-      background: rgba(26, 21, 16, 0.92);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid rgba(201, 168, 76, 0.15);
-      padding: 1rem 2rem;
-      display: flex; justify-content: space-between; align-items: center;
-    }
-    nav .logo { font-size: 1.1rem; font-weight: bold; color: var(--gold); letter-spacing: 0.05em; }
-    nav .links { display: flex; gap: 1.5rem; font-size: 0.9rem; }
-    nav .links a { color: var(--parchment); opacity: 0.7; transition: opacity 0.2s; }
-    nav .links a:hover { opacity: 1; }
-
-    /* Hero */
-    .hero {
-      min-height: 100vh;
-      display: flex; flex-direction: column; justify-content: center; align-items: center;
-      text-align: center;
-      padding: 6rem 2rem 4rem;
-      background: radial-gradient(ellipse at center bottom, rgba(201, 168, 76, 0.08), transparent 60%);
-    }
-    .hero h1 {
-      font-size: clamp(2.5rem, 6vw, 4.5rem);
-      color: var(--gold);
-      letter-spacing: 0.04em;
-      margin-bottom: 1rem;
-      font-weight: normal;
-    }
-    .hero .subtitle {
-      font-size: clamp(1rem, 2.5vw, 1.35rem);
-      color: var(--parchment);
-      opacity: 0.7;
-      max-width: 600px;
-      margin-bottom: 2.5rem;
-    }
-    .badge-link {
-      display: inline-block;
-      transition: transform 0.2s;
-    }
-    .badge-link:hover { transform: scale(1.05); }
-    .badge-link img { height: 54px; }
-
-    /* Sections */
-    section { padding: 5rem 2rem; max-width: 900px; margin: 0 auto; }
-    section h2 {
-      font-size: 1.8rem; color: var(--gold); margin-bottom: 2rem;
-      font-weight: normal; text-align: center; letter-spacing: 0.03em;
-    }
-    .divider {
-      width: 60px; height: 1px;
-      background: var(--gold-dim);
-      margin: 0 auto 3rem;
-    }
-
-    /* Features */
-    .features {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 2rem;
-    }
-    .feature {
-      background: rgba(201, 168, 76, 0.04);
-      border: 1px solid rgba(201, 168, 76, 0.1);
-      border-radius: 12px;
-      padding: 2rem;
-      transition: border-color 0.2s;
-    }
-    .feature:hover { border-color: rgba(201, 168, 76, 0.3); }
-    .feature h3 { color: var(--gold); font-size: 1.1rem; margin-bottom: 0.75rem; font-weight: normal; }
-    .feature p { font-size: 0.95rem; opacity: 0.75; }
-
-    /* Stats */
-    .stats {
-      display: flex; justify-content: center; gap: 3rem; flex-wrap: wrap;
-      margin: 3rem 0;
-    }
-    .stat { text-align: center; }
-    .stat .num { font-size: 2.5rem; color: var(--gold); display: block; }
-    .stat .label { font-size: 0.85rem; opacity: 0.6; text-transform: uppercase; letter-spacing: 0.1em; }
-
-    /* Privacy callout */
-    .privacy-callout {
-      background: rgba(201, 168, 76, 0.06);
-      border: 1px solid rgba(201, 168, 76, 0.15);
-      border-radius: 12px;
-      padding: 2.5rem;
-      text-align: center;
-      margin-top: 2rem;
-    }
-    .privacy-callout p { font-size: 1.1rem; opacity: 0.85; }
-    .privacy-callout strong { color: var(--gold); }
-
-    /* Footer */
-    footer {
-      text-align: center;
-      padding: 3rem 2rem;
-      border-top: 1px solid rgba(201, 168, 76, 0.1);
-      font-size: 0.85rem;
-      opacity: 0.5;
-    }
-    footer .links { margin-top: 0.75rem; display: flex; justify-content: center; gap: 1.5rem; }
-
-    @media (max-width: 600px) {
-      nav .links { gap: 1rem; font-size: 0.8rem; }
-      .stats { gap: 2rem; }
-    }
-  </style>
+  <link rel="alternate" hreflang="en" href="https://alpozcan.github.io/middleearth-site/">
+  <link rel="alternate" hreflang="de" href="https://alpozcan.github.io/middleearth-site/de/">
+  <link rel="alternate" hreflang="es" href="https://alpozcan.github.io/middleearth-site/es/">
+  <link rel="alternate" hreflang="x-default" href="https://alpozcan.github.io/middleearth-site/">
+  <meta name="theme-color" content="#1a1510">
+  <meta name="color-scheme" content="dark">
+  <meta name="apple-itunes-app" content="app-id=6759880971">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/icon-32.png">
+  <link rel="apple-touch-icon" href="assets/img/icon-180.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Middle-earth Explorer">
+  <meta property="og:title" content="Middle-earth Explorer: Tolkien's world on iPhone and iPad">
+  <meta property="og:description" content="An interactive map, every journey stop by stop, a timeline of the Ages and the new season without spoilers. Free on the App Store.">
+  <meta property="og:url" content="https://alpozcan.github.io/middleearth-site/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:image" content="https://alpozcan.github.io/middleearth-site/assets/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The Middle-earth Explorer app icon over an inked scroll that unrolls into a mountain landscape">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Middle-earth Explorer: Tolkien's world on iPhone and iPad">
+  <meta name="twitter:description" content="An interactive map, every journey stop by stop, a timeline of the Ages and the new season without spoilers. Free on the App Store.">
+  <meta name="twitter:image" content="https://alpozcan.github.io/middleearth-site/assets/img/og.jpg">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/app-store.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "Middle-earth Explorer",
+    "description": "Your companion to Tolkien's world, from the First Age to the end of the Third: an interactive map, quest timelines, character profiles, a series guide without spoilers and live events near you.",
+    "url": "https://alpozcan.github.io/middleearth-site/",
+    "image": "https://alpozcan.github.io/middleearth-site/assets/img/og.jpg",
+    "installUrl": "https://apps.apple.com/app/id6759880971",
+    "sameAs": "https://apps.apple.com/app/id6759880971",
+    "operatingSystem": "iOS, iPadOS",
+    "applicationCategory": "ReferenceApplication",
+    "inLanguage": "en",
+    "author": { "@type": "Person", "name": "Alp Ozcan" },
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.5", "ratingCount": "18", "bestRating": "5", "worstRating": "1" }
+  }
+  </script>
 </head>
 <body>
-  <nav>
-    <div class="logo">Middle-earth Explorer</div>
-    <div class="links">
-      <a href="#features">Features</a>
-      <a href="privacy.html">Privacy</a>
-      <a href="support.html">Support</a>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="./" aria-label="Middle-earth Explorer, home">
+        <img src="assets/img/icon-64.png" width="32" height="32" alt="">
+        <span>Middle-earth Explorer</span>
+      </a>
+      <nav aria-label="Main">
+        <ul class="menu">
+          <li><a href="#map">Features</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="support.html">Support</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Language">
+        <ul class="langs">
+          <li><a href="./" hreflang="en" lang="en" aria-current="page" title="English">EN</a></li>
+          <li><a href="de/" hreflang="de" lang="de" title="Deutsch">DE</a></li>
+          <li><a href="es/" hreflang="es" lang="es" title="Español">ES</a></li>
+        </ul>
+      </nav>
+      <a class="btn" href="https://apps.apple.com/app/id6759880971?ct=site-en-nav" data-ct="site-en-nav">Get the app</a>
     </div>
-  </nav>
+  </header>
 
-  <section class="hero">
-    <h1>Middle-earth Explorer</h1>
-    <p class="subtitle">An interactive map with 28+ locations, 90+ events, and 10 epic quest timelines — beautifully crafted for Tolkien fans.</p>
-    <a class="badge-link" href="https://apps.apple.com/app/middle-earth-explorer/id6759880971">
-      <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store">
-    </a>
-  </section>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <picture class="hero-art">
+        <source type="image/avif" srcset="assets/img/art06-800.avif 800w, assets/img/art06-1400.avif 1400w, assets/img/art06-2240.avif 2240w" sizes="100vw">
+        <source type="image/webp" srcset="assets/img/art06-800.webp 800w, assets/img/art06-1400.webp 1400w, assets/img/art06-2240.webp 2240w" sizes="100vw">
+        <img src="assets/img/art06-1400.jpg" srcset="assets/img/art06-800.jpg 800w, assets/img/art06-1400.jpg 1400w, assets/img/art06-2240.jpg 2240w" sizes="100vw" width="2240" height="960" alt="" fetchpriority="high" decoding="async">
+      </picture>
+      <div class="wrap">
+        <div class="hero-copy">
+          <span class="eyebrow">For iPhone and iPad</span>
+          <h1 id="hero-title">Middle-earth Explorer <span>Tolkien's world, from the First Age to the end of the Third</span></h1>
+          <p class="lead">Explore an interactive map, follow every journey, keep up with the new season without spoilers, and find live concerts and screenings near you.</p>
+          <div class="cta">
+            <a class="badge" href="https://apps.apple.com/app/id6759880971?ct=site-en-hero" data-ct="site-en-hero">
+              <img src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" width="168" height="56" alt="Download on the App Store">
+            </a>
+            <p class="cta-note">Free to download. Fellowship+ is optional.</p>
+          </div>
+          <p class="rating"><span class="stars" aria-hidden="true">★</span> <span>Rated 4.5 out of 5 from 18 ratings on the US App Store</span></p>
+        </div>
+        <div class="device">
+          <div class="device-screen">
+            <picture>
+              <source type="image/avif" srcset="assets/img/us-hero-300.avif 300w, assets/img/us-hero-600.avif 600w, assets/img/us-hero-900.avif 900w" sizes="(min-width: 900px) 280px, 58vw">
+              <source type="image/webp" srcset="assets/img/us-hero-300.webp 300w, assets/img/us-hero-600.webp 600w, assets/img/us-hero-900.webp 900w" sizes="(min-width: 900px) 280px, 58vw">
+              <img src="assets/img/us-hero-600.jpg" srcset="assets/img/us-hero-300.jpg 300w, assets/img/us-hero-600.jpg 600w, assets/img/us-hero-900.jpg 900w" sizes="(min-width: 900px) 280px, 58vw" width="300" height="651" alt="The app's hand-drawn map of the north-west, with place markers and the card for Hobbiton open" decoding="async">
+            </picture>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <section>
-    <div class="stats">
-      <div class="stat"><span class="num">28+</span><span class="label">Locations</span></div>
-      <div class="stat"><span class="num">90+</span><span class="label">Events</span></div>
-      <div class="stat"><span class="num">10</span><span class="label">Quest Timelines</span></div>
-      <div class="stat"><span class="num">26</span><span class="label">Characters</span></div>
-    </div>
-  </section>
+    <section class="news" aria-labelledby="news-title">
+      <div class="wrap">
+        <h2 id="news-title">New in 3.3</h2>
+        <ul class="chips">
+          <li>Series guide</li>
+          <li>Watched through</li>
+          <li>The Rings</li>
+          <li>Númenor on the map</li>
+          <li>A Timeline of the Ages</li>
+          <li>Journeys stop by stop</li>
+          <li>Middle-earth dates</li>
+        </ul>
+      </div>
+    </section>
 
-  <section id="features">
-    <h2>Features</h2>
-    <div class="divider"></div>
-    <div class="features">
-      <div class="feature">
-        <h3>Interactive Map</h3>
-        <p>Browse all of Middle-earth on a hand-drawn style map. Tap any location for deep lore — The Shire, Rivendell, Mordor, and more.</p>
+    <section class="feature" id="map" aria-labelledby="map-title">
+      <div class="wrap banner">
+          <picture>
+            <source type="image/avif" srcset="assets/img/art05-800.avif 800w, assets/img/art05-1600.avif 1600w" sizes="(min-width: 1170px) 1120px, calc(100vw - 2.5rem)">
+            <source type="image/webp" srcset="assets/img/art05-800.webp 800w, assets/img/art05-1600.webp 1600w" sizes="(min-width: 1170px) 1120px, calc(100vw - 2.5rem)">
+            <img src="assets/img/art05-800.jpg" srcset="assets/img/art05-800.jpg 800w, assets/img/art05-1600.jpg 1600w" sizes="(min-width: 1170px) 1120px, calc(100vw - 2.5rem)" width="1600" height="686" alt="An inked mountain range at sunrise on aged parchment, with a burning peak at its heart" loading="lazy" decoding="async">
+          </picture>
       </div>
-      <div class="feature">
-        <h3>Quest Timelines</h3>
-        <p>10 timelines from The Hobbit to The Return of the King. Swipe through battles, departures, and milestones step by step.</p>
+      <div class="wrap">
+        <div class="copy">
+          <p class="kicker">Explore the map</p>
+          <h2 id="map-title">A hand-drawn map with 50+ places</h2>
+          <p>Browse Middle-earth on a detailed hand-drawn style map. Tap any place for its lore, and filter by people: Elves, Dwarves, Hobbits, Men and the creatures of shadow.</p>
+        </div>
+        <ul class="ticks">
+          <li>Filter the map, then play any journey stop by stop, with a date and a short story at each stop</li>
+          <li>Númenor and new places of the Second Age</li>
+          <li>Search across places, events and journeys, and save your favourites</li>
+        </ul>
       </div>
-      <div class="feature">
-        <h3>Character Profiles</h3>
-        <p>26 major characters with detailed profiles and portraits. Follow their journeys traced across the map.</p>
-      </div>
-      <div class="feature">
-        <h3>Search & Bookmarks</h3>
-        <p>Full-text search across locations, events, and paths. Bookmark favorites and create custom collections.</p>
-      </div>
-      <div class="feature">
-        <h3>43 Languages</h3>
-        <p>Complete localization and accessibility with full VoiceOver support and Dynamic Type scaling.</p>
-      </div>
-      <div class="feature">
-        <h3>Works Offline</h3>
-        <p>The map, places and characters work without a connection, so you can explore anytime, anywhere. News, clips and live events need one.</p>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <section>
-    <div class="privacy-callout">
-      <p><strong>Free to download. No ads of its own. No tracking. No account needed.</strong></p>
-      <p style="margin-top: 0.75rem;">Most of your data stays on your device. Analytics and crash reports can be turned off, and news alerts and the account are optional. See the <a href="privacy.html">Privacy Policy</a>.</p>
-    </div>
-  </section>
+    <section class="feature flip" id="timeline" aria-labelledby="timeline-title">
+      <div class="wrap">
+        <div class="copy">
+          <p class="kicker">Follow the quests</p>
+          <h2 id="timeline-title">Every Age on one timeline</h2>
+          <p>A Timeline across the First, Second and Third Ages, with a page for each age. Quest timelines and 90+ events take you up to the end of the War of the Ring.</p>
+          <ul class="ticks">
+            <li>Step through battles, departures, encounters and milestones in story order</li>
+            <li>See where each event happened on the map with a single tap</li>
+          </ul>
+        </div>
+        <figure class="shot">
+          <picture>
+            <source type="image/avif" srcset="assets/img/us-5-360.avif 360w, assets/img/us-5-720.avif 720w" sizes="(min-width: 900px) 320px, 76vw">
+            <source type="image/webp" srcset="assets/img/us-5-360.webp 360w, assets/img/us-5-720.webp 720w" sizes="(min-width: 900px) 320px, 76vw">
+            <img src="assets/img/us-5-360.jpg" srcset="assets/img/us-5-360.jpg 360w, assets/img/us-5-720.jpg 720w" sizes="(min-width: 900px) 320px, 76vw" width="360" height="782" alt="App Store screenshot: Middle-earth, Age by Age. The History and Timeline screen lists the Ages, the works and the quests" loading="lazy" decoding="async">
+          </picture>
+        </figure>
+      </div>
+    </section>
 
-  <footer>
-    <p>&copy; 2025 Alp Ozcan. All rights reserved.</p>
-    <div class="links">
-      <a href="privacy.html">Privacy Policy</a>
-      <a href="support.html">Support</a>
+    <section class="feature" id="characters" aria-labelledby="characters-title">
+      <div class="wrap banner tree">
+          <picture>
+            <source type="image/avif" srcset="assets/img/tree-800.avif 800w, assets/img/tree-1600.avif 1600w" sizes="(min-width: 1170px) 1120px, calc(100vw - 2.5rem)">
+            <source type="image/webp" srcset="assets/img/tree-800.webp 800w, assets/img/tree-1600.webp 1600w" sizes="(min-width: 1170px) 1120px, calc(100vw - 2.5rem)">
+            <img src="assets/img/tree-800.jpg" srcset="assets/img/tree-800.jpg 800w, assets/img/tree-1600.jpg 1600w" sizes="(min-width: 1170px) 1120px, calc(100vw - 2.5rem)" width="1600" height="533" alt="A tapestry of a golden tree hung with the emblems of great houses, with travellers walking beneath it" loading="lazy" decoding="async">
+          </picture>
+      </div>
+      <div class="wrap">
+        <div class="copy">
+          <p class="kicker">Meet the characters</p>
+          <h2 id="characters-title">The people, and the Rings they bore</h2>
+          <p>Profiles for the major characters of the books, the films and the series.</p>
+          <ul class="ticks">
+            <li>The Rings: where each of the great rings was made and who has borne it</li>
+            <li>Spoiler Shield keeps what you haven't reached yet hidden</li>
+          </ul>
+        </div>
+        <figure class="shot">
+          <picture>
+            <source type="image/avif" srcset="assets/img/us-4-360.avif 360w, assets/img/us-4-720.avif 720w" sizes="(min-width: 900px) 320px, 76vw">
+            <source type="image/webp" srcset="assets/img/us-4-360.webp 360w, assets/img/us-4-720.webp 720w" sizes="(min-width: 900px) 320px, 76vw">
+            <img src="assets/img/us-4-360.jpg" srcset="assets/img/us-4-360.jpg 360w, assets/img/us-4-720.jpg 720w" sizes="(min-width: 900px) 320px, 76vw" width="360" height="782" alt="App Store screenshot: Every Great Ring. The Rings screen shows a golden ring and where each was made" loading="lazy" decoding="async">
+          </picture>
+        </figure>
+      </div>
+    </section>
+
+    <section class="feature flip" id="lore" aria-labelledby="lore-title">
+      <div class="wrap">
+        <div class="copy">
+          <p class="kicker">Lore and play</p>
+          <h2 id="lore-title">Riddles, a quiz and your Journey Order</h2>
+          <p>A Daily Riddle with streaks, and a 10-question quiz to find your fellow traveller. Journey Order puts the films, the series and the books in release order or in-world order.</p>
+          <ul class="ticks">
+            <li>Films and series with cast, crew and ratings</li>
+            <li>Tolkien's books with cover art</li>
+            <li>Video clips in YouTube's official player</li>
+            <li>News from trusted sources, with optional alerts on the topics you choose</li>
+          </ul>
+        </div>
+        <figure class="shot">
+          <picture>
+            <source type="image/avif" srcset="assets/img/us-6-360.avif 360w, assets/img/us-6-720.avif 720w" sizes="(min-width: 900px) 320px, 76vw">
+            <source type="image/webp" srcset="assets/img/us-6-360.webp 360w, assets/img/us-6-720.webp 720w" sizes="(min-width: 900px) 320px, 76vw">
+            <img src="assets/img/us-6-360.jpg" srcset="assets/img/us-6-360.jpg 360w, assets/img/us-6-720.jpg 720w" sizes="(min-width: 900px) 320px, 76vw" width="360" height="782" alt="App Store screenshot: Your Journey Order. Films and series in release order, with progress ticked off" loading="lazy" decoding="async">
+          </picture>
+        </figure>
+      </div>
+    </section>
+
+    <section class="feature" id="series" aria-labelledby="series-title">
+      <div class="wrap">
+        <div class="copy">
+          <p class="kicker">The new season</p>
+          <h2 id="series-title">Keep up without spoilers</h2>
+          <p>A series guide with episodes and air dates, who's who, places and official clips for the new season. Say how far you've watched, and series plot past that point stays hidden across the app.</p>
+          <ul class="ticks">
+            <li>Spoiler Shield: tell the app how far you've read or watched, and later content stays hidden</li>
+            <li>Clips on iPhone play full screen: tap to pause, swipe for the next</li>
+          </ul>
+        </div>
+        <figure class="shot">
+          <picture>
+            <source type="image/avif" srcset="assets/img/us-2-360.avif 360w, assets/img/us-2-720.avif 720w" sizes="(min-width: 900px) 320px, 76vw">
+            <source type="image/webp" srcset="assets/img/us-2-360.webp 360w, assets/img/us-2-720.webp 720w" sizes="(min-width: 900px) 320px, 76vw">
+            <img src="assets/img/us-2-360.jpg" srcset="assets/img/us-2-360.jpg 360w, assets/img/us-2-720.jpg 720w" sizes="(min-width: 900px) 320px, 76vw" width="360" height="782" alt="App Store screenshot: Watch Without Spoilers. Pick the last episode you finished and the rest stays hidden" loading="lazy" decoding="async">
+          </picture>
+        </figure>
+      </div>
+    </section>
+
+    <section class="feature flip" id="events" aria-labelledby="events-title">
+      <div class="wrap">
+        <div class="copy">
+          <p class="kicker">Play and plan</p>
+          <h2 id="events-title">Concerts, screenings and the big dates</h2>
+          <p>Find concerts, screenings and fan gatherings near you. Middle-earth dates adds optional reminders for big anniversaries, such as the first film's 25th on 19 December 2026.</p>
+        </div>
+        <figure class="shot">
+          <picture>
+            <source type="image/avif" srcset="assets/img/us-7-360.avif 360w, assets/img/us-7-720.avif 720w" sizes="(min-width: 900px) 320px, 76vw">
+            <source type="image/webp" srcset="assets/img/us-7-360.webp 360w, assets/img/us-7-720.webp 720w" sizes="(min-width: 900px) 320px, 76vw">
+            <img src="assets/img/us-7-360.jpg" srcset="assets/img/us-7-360.jpg 360w, assets/img/us-7-720.jpg 720w" sizes="(min-width: 900px) 320px, 76vw" width="360" height="782" alt="App Store screenshot: Events Near You. Concerts and screenings listed by date and distance" loading="lazy" decoding="async">
+          </picture>
+        </figure>
+      </div>
+    </section>
+
+    <section class="gallery" aria-labelledby="gallery-title">
+      <div class="wrap section-head">
+        <h2 id="gallery-title">More to discover</h2>
+        <p>The screenshots from the App Store, as they are today.</p>
+      </div>
+      <ul class="strip">
+        <li><figure class="shot"><picture>
+          <source type="image/avif" srcset="assets/img/us-3-360.avif 360w, assets/img/us-3-720.avif 720w" sizes="(min-width: 900px) 260px, 64vw">
+          <source type="image/webp" srcset="assets/img/us-3-360.webp 360w, assets/img/us-3-720.webp 720w" sizes="(min-width: 900px) 260px, 64vw">
+          <img src="assets/img/us-3-360.jpg" srcset="assets/img/us-3-360.jpg 360w, assets/img/us-3-720.jpg 720w" sizes="(min-width: 900px) 260px, 64vw" width="360" height="782" alt="App Store screenshot: Never Miss a Big Date. Anniversaries with optional reminders" loading="lazy" decoding="async">
+        </picture></figure></li>
+        <li><figure class="shot"><picture>
+          <source type="image/avif" srcset="assets/img/us-8-360.avif 360w, assets/img/us-8-720.avif 720w" sizes="(min-width: 900px) 260px, 64vw">
+          <source type="image/webp" srcset="assets/img/us-8-360.webp 360w, assets/img/us-8-720.webp 720w" sizes="(min-width: 900px) 260px, 64vw">
+          <img src="assets/img/us-8-360.jpg" srcset="assets/img/us-8-360.jpg 360w, assets/img/us-8-720.jpg 720w" sizes="(min-width: 900px) 260px, 64vw" width="360" height="782" alt="App Store screenshot: App icons to choose from, with Fellowship+" loading="lazy" decoding="async">
+        </picture></figure></li>
+        <li><figure class="shot"><picture>
+          <source type="image/avif" srcset="assets/img/us-9-360.avif 360w, assets/img/us-9-720.avif 720w" sizes="(min-width: 900px) 260px, 64vw">
+          <source type="image/webp" srcset="assets/img/us-9-360.webp 360w, assets/img/us-9-720.webp 720w" sizes="(min-width: 900px) 260px, 64vw">
+          <img src="assets/img/us-9-360.jpg" srcset="assets/img/us-9-360.jpg 360w, assets/img/us-9-720.jpg 720w" sizes="(min-width: 900px) 260px, 64vw" width="360" height="782" alt="App Store screenshot: Visit New Zealand's filming sites on a trail map" loading="lazy" decoding="async">
+        </picture></figure></li>
+      </ul>
+    </section>
+
+    <section class="trust" id="privacy" aria-labelledby="trust-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker center">Offline and private</p>
+          <h2 id="trust-title">Yours, even without a signal</h2>
+        </div>
+        <ul class="cards">
+          <li class="card">
+            <h3>Works offline</h3>
+            <p>The map, places, events and characters are in the app and work without a connection. News, video clips, live events and some film and book details need one.</p>
+          </li>
+          <li class="card">
+            <h3>No account needed</h3>
+            <p>Every part of the app works without an account. Bookmarks, progress and your Spoiler Shield settings stay on your device.</p>
+          </li>
+          <li class="card">
+            <h3>No cross-app tracking</h3>
+            <p>The app doesn't track you across other companies' apps or websites, shows no ads of its own and never sells data. Usage analytics and crash reports can be turned off in Profile &gt; Privacy.</p>
+          </li>
+        </ul>
+        <p class="more"><a href="privacy.html">Read the Privacy Policy</a></p>
+      </div>
+    </section>
+
+    <section class="pricing" id="pricing" aria-labelledby="pricing-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker center">Pricing</p>
+          <h2 id="pricing-title">Free to explore. Fellowship+ if you want more.</h2>
+        </div>
+        <div class="plans">
+          <div class="plan">
+            <h3>Free</h3>
+            <p class="price">Free download</p>
+            <p>The map, timeline, lore, character profiles, the release, chronological and reading orders, film tracking, the daily riddle, the quiz and the basic Spoiler Shield are free.</p>
+          </div>
+          <div class="plan plus">
+            <h3>Fellowship+</h3>
+            <p class="price">Optional subscription</p>
+            <p>Fellowship+ is an optional subscription that adds more on top. The App Store page lists everything it includes and the price in your country.</p>
+            <p><a href="https://apps.apple.com/app/id6759880971?ct=site-en-pricing" data-ct="site-en-pricing">See Fellowship+ on the App Store</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="final" aria-labelledby="final-title">
+      <picture class="art">
+        <source type="image/avif" srcset="assets/img/art05-800.avif 800w, assets/img/art05-1600.avif 1600w" sizes="100vw">
+        <source type="image/webp" srcset="assets/img/art05-800.webp 800w, assets/img/art05-1600.webp 1600w" sizes="100vw">
+        <img src="assets/img/art05-800.jpg" srcset="assets/img/art05-800.jpg 800w, assets/img/art05-1600.jpg 1600w" sizes="100vw" width="1600" height="686" alt="" loading="lazy" decoding="async">
+      </picture>
+      <div class="wrap">
+        <img class="app-icon" src="assets/img/icon-180.png" width="88" height="88" alt="" loading="lazy" decoding="async">
+        <h2 id="final-title">Begin the journey</h2>
+        <p>From the First Age to the end of the Third, in your pocket.</p>
+        <div class="cta">
+          <a class="badge" href="https://apps.apple.com/app/id6759880971?ct=site-en-final" data-ct="site-en-final">
+            <img src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" width="168" height="56" alt="Download on the App Store" loading="lazy">
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <ul class="foot-links">
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="support.html">Support</a></li>
+        <li><a href="mailto:hi@alp.me">hi@alp.me</a></li>
+        <li><a href="de/" hreflang="de" lang="de">Deutsch</a></li>
+        <li><a href="es/" hreflang="es" lang="es">Español</a></li>
+      </ul>
+      <div class="legal">
+        <p>Middle-earth Explorer is an unofficial fan app. It is not affiliated with, endorsed or sponsored by the Tolkien Estate, Middle-earth Enterprises, Amazon or Warner Bros. All names and marks belong to their owners.</p>
+        <p>Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</p>
+        <p>&copy; 2025–2026 Alp Ozcan</p>
+      </div>
     </div>
   </footer>
 </body>
