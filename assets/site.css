@@ -84,7 +84,7 @@ a:hover { color: var(--gold-hi); }
 .hero::before {
   content: ""; position: absolute; inset: 0; z-index: -1;
   background:
-    linear-gradient(180deg, rgba(26, 21, 16, 0.94) 0%, rgba(26, 21, 16, 0.78) 42%, rgba(26, 21, 16, 0.55) 70%, var(--bg) 100%);
+    linear-gradient(180deg, rgba(26, 21, 16, 0.95) 0%, rgba(26, 21, 16, 0.88) 45%, rgba(26, 21, 16, 0.55) 72%, var(--bg) 100%);
 }
 .hero .wrap {
   display: grid; gap: 2.5rem; align-items: center; justify-items: center; text-align: center;
@@ -118,7 +118,7 @@ a:hover { color: var(--gold-hi); }
 @media (min-width: 900px) {
   .hero-art img { object-position: 50% 50%; }
   .hero::before {
-    background: linear-gradient(90deg, rgba(26, 21, 16, 0.96) 0%, rgba(26, 21, 16, 0.86) 40%, rgba(26, 21, 16, 0.25) 75%, rgba(26, 21, 16, 0.45) 100%),
+    background: linear-gradient(90deg, rgba(26, 21, 16, 0.96) 0%, rgba(26, 21, 16, 0.9) 45%, rgba(26, 21, 16, 0.45) 72%, rgba(26, 21, 16, 0.3) 100%),
                 linear-gradient(180deg, transparent 70%, var(--bg) 100%);
   }
   .hero .wrap { grid-template-columns: 1.15fr 0.85fr; text-align: left; justify-items: start; padding: 5rem 0 5.5rem; }
@@ -129,7 +129,7 @@ a:hover { color: var(--gold-hi); }
 
 /* ---------- What's new ---------- */
 .news { padding: 2.25rem 0 0.5rem; }
-.news h2 { font-size: 0.8rem; font-family: var(--sans); letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold-hi); text-align: center; margin-bottom: 1rem; }
+section.news h2 { font-size: 0.8rem; font-family: var(--sans); letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold-hi); text-align: center; margin-bottom: 1rem; }
 .chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.6rem; list-style: none; margin: 0; padding: 0; }
 .chips li {
   padding: 0.4rem 0.9rem; border: 1px solid var(--line); border-radius: 999px;
@@ -233,8 +233,10 @@ a:hover { color: var(--gold-hi); }
   .topbar .btn { padding: 0.45rem 0.8rem; font-size: 0.85rem; }
   .brand span { font-size: 0.98rem; }
 }
-@media (max-width: 400px) {
+@media (max-width: 560px) {
+  /* icon only: the name is the h1 right below, and the language switch and CTA must fit at 360px */
   .brand span { display: none; }
+  .topbar .wrap { gap: 0.6rem; }
 }
 
 @media (prefers-reduced-motion: no-preference) {
