@@ -29,9 +29,14 @@ h2{font-size:clamp(1.5rem,5vw,2.25rem);color:#f3d28e}
 p{margin:6px auto;max-width:29em;text-wrap:balance}
 a,button{color:#f8d48a;text-underline-offset:.2em}
 .download,button{font:600 .94rem/1.4 system-ui,sans-serif}
-.screens{display:flex;justify-content:center;gap:10px;margin:20px auto}
-.screens img{width:calc(50% - 5px);height:auto;border-radius:10px;border:1px solid #af9966}
-#read25{border-top:1px solid #ad9c6480;padding-top:12px}
+.tree{display:block;width:min(100%,264px);height:auto;margin:15px auto;border-radius:6%;border:1px solid #af9966}
+@media(min-width:900px){
+ main{width:min(100%,66rem);display:grid;grid-template-columns:40% 1fr;column-gap:4%;align-items:center}
+ .tree{grid-column:1;grid-row:1/5;width:100%;margin:0}
+ .intro,#read25,#closed,footer{grid-column:2}
+ h1{font-size:clamp(2rem,4vw,2.85rem)}
+}
+#read25{margin-top:14px;border-top:1px solid #ad9c6480;padding-top:12px}
 .rules,footer,.date{font: .92rem/1.45 system-ui,sans-serif}
 .rules,footer a{font-size:.83rem;color:#c5d5c9}
 .action{display:flex;align-items:center;justify-content:center;gap:18px;margin:16px auto 10px}
@@ -41,23 +46,20 @@ button{border:none;background:none;cursor:pointer;text-decoration:underline;padd
 footer{margin-top:12px}
 @media(max-width:600px){
  body{font-size:16px;padding:8px}
- .action img,.screens .reader{display:none}
- .screens img{width:min(100%,330px)}
- .screens{margin:15px auto}
+ .action img{display:none}
  .date{font-size:.85rem;text-wrap:pretty}
 }
 </style>
 </head>
 <body>
 <main>
+<div class="intro">
 <img src="gift-icon.jpg" alt="" width="68" height="68" style="border-radius:23%">
 <h1 dir="ltr">Middle-earth Explorer</h1>
 <p class="about">Maps, family trees and timelines for readers. Set your reading progress to hide spoilers.</p>
 <a class="download" href="https://apps.apple.com/app/middle-earth-explorer/id6759880971">Download the free app without a code</a>
-<div class="screens">
-<img src="gift-map.webp" width="640" height="278" alt="">
-<img class="reader" src="gift-reader.webp" width="640" height="277" alt="Spoiler Shield hides details past your progress">
 </div>
+<img class="tree" src="gift-tree.webp" width="640" height="782" alt="Family tree with a gold line linking the parents’ portraits to a larger portrait of their son">
 <section id="read25">
 <h2 class="deal">3 months of Fellowship+ free</h2>
 <p class="plus">Unlock all family trees.</p>
@@ -74,6 +76,6 @@ footer{margin-top:12px}
 <p hidden id="closed">This gift has ended. Thank you for reading with us.</p>
 <footer><a href="./">Unofficial fan app</a></footer>
 </main>
-<script src="gift.js"></script>
+<script src="gift.js?tree"></script>
 </body>
 </html>

@@ -34,7 +34,8 @@
     "افتح في App Store",
     "شارك الهدية",
     "تم نسخ الرابط",
-    "تطبيق غير رسمي من صنع المعجبين"
+    "تطبيق غير رسمي من صنع المعجبين",
+    "شجرة عائلة يربط فيها خط ذهبي صورتي الوالدين بصورة أكبر لابنهما"
   ],
   "ca": [
     "Mapes, arbres genealògics i cronologies. Indica fins on has llegit per evitar espòilers.",
@@ -46,7 +47,8 @@
     "Obre a l’App Store",
     "Comparteix el regal",
     "Enllaç copiat",
-    "App no oficial feta per fans"
+    "App no oficial feta per fans",
+    "Arbre genealògic amb una línia daurada que uneix els retrats dels pares amb un retrat més gran del fill"
   ],
   "cs": [
     "Mapy, rodokmeny a časové osy pro čtenáře. Nastavte, kam jste dočetli, a skryjte spoilery.",
@@ -58,7 +60,8 @@
     "Otevřít v App Storu",
     "Sdílet dárek",
     "Odkaz zkopírován",
-    "Neoficiální fanouškovská aplikace"
+    "Neoficiální fanouškovská aplikace",
+    "Rodokmen se zlatou čarou spojující portréty rodičů s větším portrétem syna"
   ],
   "da": [
     "Kort, stamtræer og tidslinjer for læsere. Angiv, hvor langt du har læst, for at skjule spoilere.",
@@ -70,7 +73,8 @@
     "Åbn i App Store",
     "Del gaven",
     "Linket er kopieret",
-    "Uofficiel fanapp"
+    "Uofficiel fanapp",
+    "Stamtræ med en gylden linje fra forældrenes portrætter til et større portræt af deres søn"
   ],
   "de": [
     "Karten, Stammbäume und Zeitleisten zum Mitlesen. Gib deinen Lesestand an, um Spoiler auszublenden.",
@@ -82,7 +86,8 @@
     "Im App Store öffnen",
     "Geschenk teilen",
     "Link kopiert",
-    "Inoffizielle Fan-App"
+    "Inoffizielle Fan-App",
+    "Stammbaum mit einer goldenen Linie von den Porträts der Eltern zum größeren Porträt ihres Sohnes"
   ],
   "el": [
     "Χάρτες, γενεαλογικά δέντρα και χρονολόγια. Δήλωσε μέχρι πού διάβασες για να κρύψεις τα σπόιλερ.",
@@ -94,7 +99,8 @@
     "Άνοιγμα στο App Store",
     "Μοιράσου το δώρο",
     "Ο σύνδεσμος αντιγράφηκε",
-    "Ανεπίσημη εφαρμογή από θαυμαστές"
+    "Ανεπίσημη εφαρμογή από θαυμαστές",
+    "Γενεαλογικό δέντρο με μια χρυσή γραμμή που συνδέει τα πορτρέτα των γονιών με το μεγαλύτερο πορτρέτο του γιου τους"
   ],
   "es": [
     "Mapas, árboles genealógicos y líneas de tiempo. Indica hasta dónde has leído para ocultar lo que viene después.",
@@ -106,7 +112,8 @@
     "Abrir en el App Store",
     "Comparte el regalo",
     "Enlace copiado",
-    "Aplicación no oficial hecha por fans"
+    "Aplicación no oficial hecha por fans",
+    "Árbol genealógico con una línea dorada que une los retratos de los padres con un retrato más grande de su hijo"
   ],
   "fi": [
     "Karttoja, sukupuita ja aikajanoja lukijoille. Kerro, mihin asti olet lukenut, niin sovellus piilottaa juonipaljastukset.",
@@ -118,7 +125,8 @@
     "Avaa App Storessa",
     "Jaa lahja",
     "Linkki kopioitu",
-    "Epävirallinen fanisovellus"
+    "Epävirallinen fanisovellus",
+    "Sukupuu, jossa kultainen viiva yhdistää vanhempien muotokuvat heidän poikansa suurempaan muotokuvaan"
   ],
   "fr": [
     "Cartes, arbres généalogiques et chronologies pour accompagner votre lecture. Indiquez où vous en êtes pour masquer la suite.",
@@ -130,7 +138,8 @@
     "Ouvrir dans l’App Store",
     "Partager le cadeau",
     "Lien copié",
-    "Appli non officielle créée par des fans"
+    "Appli non officielle créée par des fans",
+    "Arbre généalogique où un trait doré relie les portraits des parents à celui de leur fils, plus grand"
   ],
   "he": [
     "מפות, עצי משפחה וצירי זמן לקוראים. סמנו עד איפה קראתם כדי להסתיר ספוילרים.",
@@ -142,7 +151,8 @@
     "פתיחה ב־App Store",
     "שיתוף המתנה",
     "הקישור הועתק",
-    "אפליקציית מעריצים לא רשמית"
+    "אפליקציית מעריצים לא רשמית",
+    "עץ משפחה שבו קו זהוב מחבר את דיוקנאות ההורים לדיוקן גדול יותר של בנם"
   ],
   "hi": [
     "पाठकों के लिए नक्शे, वंशवृक्ष और समयरेखाएँ। आगे की कहानी छिपाने के लिए बताएँ कि आपने कहाँ तक पढ़ा है।",
@@ -154,7 +164,8 @@
     "App Store में खोलें",
     "तोहफ़ा साझा करें",
     "लिंक कॉपी हो गया",
-    "प्रशंसकों का बनाया अनौपचारिक ऐप"
+    "प्रशंसकों का बनाया अनौपचारिक ऐप",
+    "वंशवृक्ष में एक सुनहरी रेखा माता-पिता के चित्रों को उनके बेटे के बड़े चित्र से जोड़ती है"
   ],
   "hr": [
     "Karte, obiteljska stabla i vremenske crte za čitatelje. Označite dokle ste pročitali kako biste sakrili nastavak radnje.",
@@ -166,7 +177,8 @@
     "Otvori u App Storeu",
     "Podijeli dar",
     "Poveznica je kopirana",
-    "Neslužbena aplikacija obožavatelja"
+    "Neslužbena aplikacija obožavatelja",
+    "Obiteljsko stablo na kojem zlatna linija povezuje portrete roditelja s većim portretom njihova sina"
   ],
   "hu": [
     "Térképek, családfák és idővonalak olvasóknak. Jelöld be, hol tartasz, hogy elrejtsd a spoilereket.",
@@ -178,7 +190,8 @@
     "Megnyitás az App Store-ban",
     "Ajándék megosztása",
     "Link másolva",
-    "Nem hivatalos rajongói app"
+    "Nem hivatalos rajongói app",
+    "Családfa, amelyen aranyszínű vonal köti össze a szülők portréit a fiuk nagyobb portréjával"
   ],
   "id": [
     "Peta, silsilah keluarga, dan linimasa untuk pembaca. Tandai sampai mana Anda membaca untuk menyembunyikan bocoran.",
@@ -190,7 +203,8 @@
     "Buka di App Store",
     "Bagikan hadiah",
     "Tautan disalin",
-    "Aplikasi penggemar tidak resmi"
+    "Aplikasi penggemar tidak resmi",
+    "Pohon keluarga dengan garis emas yang menghubungkan potret kedua orang tua dengan potret putra mereka yang lebih besar"
   ],
   "it": [
     "Mappe, alberi genealogici e cronologie per chi legge. Indica fin dove hai letto per nascondere le anticipazioni.",
@@ -202,7 +216,8 @@
     "Apri nell’App Store",
     "Condividi il regalo",
     "Link copiato",
-    "App non ufficiale creata dai fan"
+    "App non ufficiale creata dai fan",
+    "Albero genealogico con una linea dorata che collega i ritratti dei genitori a un ritratto più grande del figlio"
   ],
   "ja": [
     "読書のお供に地図、家系図、年表を。読んだところを設定すると、その先のネタバレを隠せます。",
@@ -214,7 +229,8 @@
     "App Storeで開く",
     "ギフトを共有",
     "リンクをコピーしました",
-    "非公式ファンアプリ"
+    "非公式ファンアプリ",
+    "両親の肖像と、ひと回り大きな息子の肖像を金色の線で結んだ家系図"
   ],
   "ko": [
     "독자를 위한 지도, 가계도, 연표를 만나 보세요. 읽은 곳을 설정하면 이후 내용이 가려집니다.",
@@ -226,7 +242,8 @@
     "App Store에서 열기",
     "선물 공유하기",
     "링크 복사 완료",
-    "비공식 팬 앱"
+    "비공식 팬 앱",
+    "부모의 초상화와 더 크게 그려진 아들의 초상화가 금색 선으로 이어진 가계도"
   ],
   "ms": [
     "Peta, salasilah keluarga dan garis masa untuk pembaca. Tandakan setakat mana anda membaca untuk menyembunyikan jalan cerita seterusnya.",
@@ -238,7 +255,8 @@
     "Buka dalam App Store",
     "Kongsi hadiah",
     "Pautan disalin",
-    "Aplikasi peminat tidak rasmi"
+    "Aplikasi peminat tidak rasmi",
+    "Salasilah keluarga dengan garisan emas yang menghubungkan potret ibu bapa dengan potret anak lelaki mereka yang lebih besar"
   ],
   "nl": [
     "Kaarten, stambomen en tijdlijnen voor lezers. Geef aan hoe ver je bent om spoilers te verbergen.",
@@ -250,7 +268,8 @@
     "Open in de App Store",
     "Deel het cadeau",
     "Link gekopieerd",
-    "Onofficiële fanapp"
+    "Onofficiële fanapp",
+    "Stamboom met een gouden lijn die de portretten van de ouders verbindt met een groter portret van hun zoon"
   ],
   "no": [
     "Kart, slektstrær og tidslinjer for lesere. Angi hvor langt du har lest for å skjule spoilere.",
@@ -262,7 +281,8 @@
     "Åpne i App Store",
     "Del gaven",
     "Lenken er kopiert",
-    "Uoffisiell fanapp"
+    "Uoffisiell fanapp",
+    "Slektstre med en gyllen linje fra portrettene av foreldrene til et større portrett av sønnen"
   ],
   "pl": [
     "Mapy, drzewa genealogiczne i osie czasu dla czytelników. Zaznacz, gdzie jesteś w książce, aby ukryć spoilery.",
@@ -274,7 +294,8 @@
     "Otwórz w App Store",
     "Udostępnij prezent",
     "Skopiowano link",
-    "Nieoficjalna aplikacja fanowska"
+    "Nieoficjalna aplikacja fanowska",
+    "Drzewo genealogiczne ze złotą linią łączącą portrety rodziców z większym portretem ich syna"
   ],
   "pt": [
     "Mapas, árvores genealógicas e linhas do tempo. Marque até onde leu para ocultar spoilers.",
@@ -286,7 +307,8 @@
     "Abrir na App Store",
     "Compartilhar o presente",
     "Link copiado",
-    "App não oficial feito por fãs"
+    "App não oficial feito por fãs",
+    "Árvore genealógica com uma linha dourada que liga os retratos dos pais a um retrato maior do filho"
   ],
   "pt-PT": [
     "Mapas, árvores genealógicas e cronologias. Indique até onde leu para ocultar spoilers.",
@@ -298,7 +320,8 @@
     "Abrir na App Store",
     "Partilhar a prenda",
     "Ligação copiada",
-    "App não oficial criada por fãs"
+    "App não oficial criada por fãs",
+    "Árvore genealógica em que uma linha dourada liga os retratos dos pais a um retrato maior do filho"
   ],
   "ro": [
     "Hărți, arbori genealogici și cronologii pentru cititori. Marchează până unde ai citit ca să ascunzi ce urmează.",
@@ -310,7 +333,8 @@
     "Deschide în App Store",
     "Distribuie cadoul",
     "Link copiat",
-    "Aplicație neoficială creată de fani"
+    "Aplicație neoficială creată de fani",
+    "Arbore genealogic în care o linie aurie unește portretele părinților cu un portret mai mare al fiului lor"
   ],
   "ru": [
     "Карты, родословные и хронология событий для читателей. Отметьте, до какого места дочитали, чтобы скрыть спойлеры.",
@@ -322,7 +346,8 @@
     "Открыть в App Store",
     "Поделиться подарком",
     "Ссылка скопирована",
-    "Неофициальное приложение для поклонников"
+    "Неофициальное приложение для поклонников",
+    "Семейное древо, на котором золотая линия соединяет портреты родителей с более крупным портретом сына"
   ],
   "sk": [
     "Mapy, rodokmene a časové osi pre čitateľov. Označte, kam ste dočítali, a skryte spojlery.",
@@ -334,7 +359,8 @@
     "Otvoriť v App Store",
     "Zdieľať darček",
     "Odkaz sa skopíroval",
-    "Neoficiálna fanúšikovská aplikácia"
+    "Neoficiálna fanúšikovská aplikácia",
+    "Rodokmeň so zlatou čiarou spájajúcou portréty rodičov s väčším portrétom ich syna"
   ],
   "sv": [
     "Kartor, släktträd och tidslinjer för läsare. Ange hur långt du har läst för att dölja spoilers.",
@@ -346,7 +372,8 @@
     "Öppna i App Store",
     "Dela gåvan",
     "Länken kopierad",
-    "Inofficiell fanapp"
+    "Inofficiell fanapp",
+    "Släktträd där en gyllene linje förbinder föräldrarnas porträtt med ett större porträtt av deras son"
   ],
   "th": [
     "แผนที่ ผังตระกูล และเส้นเวลาสำหรับนักอ่าน ระบุว่าอ่านถึงไหนเพื่อซ่อนเนื้อหาที่ยังไม่ได้อ่าน",
@@ -358,7 +385,8 @@
     "เปิดใน App Store",
     "แชร์ของขวัญ",
     "คัดลอกลิงก์แล้ว",
-    "แอปแฟนคลับที่ไม่เป็นทางการ"
+    "แอปแฟนคลับที่ไม่เป็นทางการ",
+    "แผนผังครอบครัวที่มีเส้นสีทองเชื่อมภาพพ่อและแม่กับภาพลูกชายขนาดใหญ่กว่า"
   ],
   "tr": [
     "Okurlar için haritalar, soy ağaçları ve zaman çizelgeleri. Okuduğunuz yeri işaretleyin, sonrasında olanlar gizlensin.",
@@ -370,7 +398,8 @@
     "App Store’da aç",
     "Hediyeyi paylaş",
     "Bağlantı kopyalandı",
-    "Resmî olmayan hayran uygulaması"
+    "Resmî olmayan hayran uygulaması",
+    "Anne ve babanın portrelerini oğullarının daha büyük portresine altın renkli bir çizgiyle bağlayan soy ağacı"
   ],
   "uk": [
     "Карти, родоводи й хронологія подій для читачів. Позначте, доки дочитали, щоб приховати спойлери.",
@@ -382,7 +411,8 @@
     "Відкрити в App Store",
     "Поділитися подарунком",
     "Посилання скопійовано",
-    "Неофіційний застосунок для шанувальників"
+    "Неофіційний застосунок для шанувальників",
+    "Родинне дерево, на якому золота лінія з’єднує портрети батьків із більшим портретом сина"
   ],
   "vi": [
     "Bản đồ, gia phả và dòng thời gian cho độc giả. Đánh dấu chỗ bạn đã đọc đến để ẩn diễn biến tiếp theo.",
@@ -394,7 +424,8 @@
     "Mở trong App Store",
     "Chia sẻ món quà",
     "Đã sao chép liên kết",
-    "Ứng dụng không chính thức của người hâm mộ"
+    "Ứng dụng không chính thức của người hâm mộ",
+    "Cây gia phả với đường màu vàng kim nối chân dung cha mẹ với bức chân dung lớn hơn của con trai họ"
   ],
   "zh-Hans": [
     "读书时随手查地图、家谱和时间线。设置阅读进度，隐藏后续剧情。",
@@ -406,7 +437,8 @@
     "在 App Store 中打开",
     "分享礼物",
     "链接已复制",
-    "非官方粉丝应用"
+    "非官方粉丝应用",
+    "家谱中，金线将父母的肖像与下方较大的儿子肖像相连"
   ],
   "zh-Hant": [
     "閱讀時隨手查地圖、家譜和時間軸。設定閱讀進度，隱藏後續劇情。",
@@ -418,7 +450,8 @@
     "在 App Store 開啟",
     "分享禮物",
     "已複製連結",
-    "非官方粉絲 App"
+    "非官方粉絲 App",
+    "家譜中，金線將父母的肖像與下方較大的兒子肖像相連"
   ]
 };
   const lang = navigator.language;
@@ -431,13 +464,13 @@
     const scope = closed ? document.documentElement : gift;
     scope.lang = locale;
     scope.dir = ["he","ar"].includes(base) ? "rtl" : "ltr";
-    const [about, download, deal, plus, date, rules, action, send, done, unofficial] = messages[locale];
+    const [about, download, deal, plus, date, rules, action, send, done, unofficial, treeAlt] = messages[locale];
     for (const [key, value] of Object.entries({about, download, deal, plus, date, rules})) {
       scope.querySelector("." + key).textContent = value.replace("Fellowship+", "\u2066Fellowship+\u2069");
     }
     if (closed) {
       document.title = "Middle-earth Explorer · " + deal;
-      document.querySelector(".reader").hidden = true;
+      document.querySelector(".tree").alt = treeAlt;
       gift.querySelector(".claim span").textContent = action;
       document.querySelector("footer a").textContent = unofficial;
       gift.querySelector("button").textContent = send;
