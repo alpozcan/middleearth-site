@@ -24,316 +24,397 @@
   }
 
   const messages = {
-  "ar-SA": [
-    "هدية للمشتركين الجدد والعائدين! ٣ أشهر مجانًا في Fellowship+ بالرمز READ25 حتى ٣١ ديسمبر بتوقيت المحيط الهادئ، بلا تجديد تلقائي. اشتراكك ساري؟ شارك الهدية!",
-    "هدية للقرّاء",
-    "٢٥٬٠٠٠ استخدام حول العالم",
+  "ar": [
+    "خرائط وأشجار عائلة وخطوط زمنية للقرّاء. حدّد أين وصلت في القراءة لإخفاء الأحداث اللاحقة.",
+    "نزّل التطبيق مجانًا بلا رمز",
+    "٣ أشهر مجانًا من Fellowship+",
+    "افتح كل أشجار العائلة.",
+    "استخدم الرمز حتى ٣١ ديسمبر (PT). ينتهي الاشتراك تلقائيًا.",
+    "للمشتركين الجدد ومن انتهت اشتراكاتهم.",
     "افتح في App Store",
     "شارك الهدية",
     "تم نسخ الرابط",
     "تطبيق غير رسمي من صنع المعجبين"
   ],
   "ca": [
-    "Regalem 3 mesos de Fellowship+ a qui s’hi subscriu per primer cop o hi torna. Codi READ25 fins al 31 de desembre (PT). Sense renovació automàtica. Passa-ho!",
-    "Un regal per als lectors",
-    "25.000 bescanvis arreu del món",
+    "Mapes, arbres genealògics i cronologies. Indica fins on has llegit per evitar espòilers.",
+    "Descarrega l’app gratis sense codi",
+    "3 mesos de Fellowship+ gratis",
+    "Desbloqueja tots els arbres genealògics.",
+    "Bescanvia el codi fins al 31 de desembre (PT). S’acaba automàticament.",
+    "Per a nous subscriptors i per a qui ja no té cap subscripció activa.",
     "Obre a l’App Store",
     "Comparteix el regal",
     "Enllaç copiat",
     "App no oficial feta per fans"
   ],
   "cs": [
-    "Noví i vracející se předplatitelé mají s kódem READ25 3 měsíce Fellowship+ zdarma do 31. 12. (PT). Bez automatického obnovení. Už máte předplatné? Sdílejte kód!",
-    "Dárek pro čtenáře",
-    "25 000 uplatnění po celém světě",
+    "Mapy, rodokmeny a časové osy pro čtenáře. Nastavte, kam jste dočetli, a skryjte spoilery.",
+    "Stáhnout aplikaci zdarma bez kódu",
+    "3 měsíce Fellowship+ zdarma",
+    "Odemkněte všechny rodokmeny.",
+    "Kód uplatněte do 31. prosince (PT). Předplatné skončí samo.",
+    "Pro nové předplatitele a ty, kterým předplatné skončilo.",
     "Otevřít v App Storu",
     "Sdílet dárek",
     "Odkaz zkopírován",
     "Neoficiální fanouškovská aplikace"
   ],
   "da": [
-    "Nye og tidligere abonnenter får 3 måneders gratis Fellowship+ med READ25 til og med 31. december (PT). Ingen automatisk fornyelse. Har du abonnement? Del koden!",
-    "En gave til læsere",
-    "25.000 indløsninger på verdensplan",
+    "Kort, stamtræer og tidslinjer for læsere. Angiv, hvor langt du har læst, for at skjule spoilere.",
+    "Hent appen gratis uden kode",
+    "3 måneders gratis Fellowship+",
+    "Få adgang til alle stamtræer.",
+    "Indløs senest 31. december (PT). Abonnementet slutter automatisk.",
+    "For nye og tidligere abonnenter.",
     "Åbn i App Store",
     "Del gaven",
     "Linket er kopieret",
     "Uofficiel fanapp"
   ],
-  "de-DE": [
-    "Für neue und ehemalige Abonnenten gibt’s 3 Monate Fellowship+ gratis mit READ25 bis 31.12. (PT). Keine automatische Verlängerung. Schon dabei? Gib den Code weiter!",
-    "Ein Geschenk für Leserinnen und Leser",
-    "Weltweit 25.000 Einlösungen",
+  "de": [
+    "Karten, Stammbäume und Zeitleisten zum Mitlesen. Gib deinen Lesestand an, um Spoiler auszublenden.",
+    "App kostenlos ohne Code laden",
+    "3 Monate Fellowship+ gratis",
+    "Schalte alle Stammbäume frei.",
+    "Bis 31. Dezember (PT) einlösen. Das Abo endet automatisch.",
+    "Für neue Abonnenten und alle, deren Abo abgelaufen ist.",
     "Im App Store öffnen",
     "Geschenk teilen",
     "Link kopiert",
     "Inoffizielle Fan-App"
   ],
   "el": [
-    "Για νέους και πρώην συνδρομητές, 3 μήνες Fellowship+ δωρεάν με READ25 έως 31/12 (PT). Χωρίς αυτόματη ανανέωση. Έχεις συνδρομή; Μοιράσου τον κωδικό!",
-    "Ένα δώρο για τους αναγνώστες",
-    "25.000 εξαργυρώσεις παγκοσμίως",
+    "Χάρτες, γενεαλογικά δέντρα και χρονολόγια. Δήλωσε μέχρι πού διάβασες για να κρύψεις τα σπόιλερ.",
+    "Κατέβασε δωρεάν την εφαρμογή χωρίς κωδικό",
+    "3 μήνες Fellowship+ δωρεάν",
+    "Ξεκλείδωσε όλα τα γενεαλογικά δέντρα.",
+    "Εξαργύρωση έως 31 Δεκεμβρίου (PT). Η συνδρομή λήγει αυτόματα.",
+    "Για νέους συνδρομητές και όσους η συνδρομή τους έχει λήξει.",
     "Άνοιγμα στο App Store",
     "Μοιράσου το δώρο",
     "Ο σύνδεσμος αντιγράφηκε",
     "Ανεπίσημη εφαρμογή από θαυμαστές"
   ],
-  "es-ES": [
-    "Si es tu primera suscripción o la anterior ya terminó, tienes 3 meses gratis de Fellowship+ con READ25 hasta el 31/12 (PT). Sin renovación automática. ¡Compártelo!",
-    "Un regalo para quienes leen",
-    "25.000 canjes en todo el mundo",
-    "Abrir en el App Store",
-    "Comparte el regalo",
-    "Enlace copiado",
-    "Aplicación no oficial hecha por fans"
-  ],
-  "es-MX": [
-    "Si es tu primera suscripción o la anterior ya venció, te regalamos 3 meses de Fellowship+ con READ25 hasta el 31/12 (PT). Sin renovación automática. ¡Comparte el código!",
-    "Un regalo para quienes leen",
-    "25.000 canjes en todo el mundo",
+  "es": [
+    "Mapas, árboles genealógicos y líneas de tiempo. Indica hasta dónde has leído para ocultar lo que viene después.",
+    "Descarga la app gratis sin código",
+    "3 meses de Fellowship+ gratis",
+    "Desbloquea todos los árboles genealógicos.",
+    "Canjea el código hasta el 31 de diciembre (PT). La suscripción termina sola.",
+    "Para nuevos suscriptores y quienes ya terminaron su suscripción.",
     "Abrir en el App Store",
     "Comparte el regalo",
     "Enlace copiado",
     "Aplicación no oficial hecha por fans"
   ],
   "fi": [
-    "Uudet ja entiset tilaajat saavat 3 kk Fellowship+ -palvelua maksutta koodilla READ25 31.12. asti (PT). Ei automaattista uusimista. Jo tilaaja? Jaa koodi!",
-    "Lahja lukijoille",
-    "25 000 lunastusta maailmanlaajuisesti",
+    "Karttoja, sukupuita ja aikajanoja lukijoille. Kerro, mihin asti olet lukenut, niin sovellus piilottaa juonipaljastukset.",
+    "Lataa sovellus maksutta ilman koodia",
+    "3 kuukautta Fellowship+‑tilausta maksutta",
+    "Avaa kaikki sukupuut.",
+    "Lunasta viimeistään 31.12. (PT). Tilaus päättyy automaattisesti.",
+    "Uusille tilaajille ja niille, joiden tilaus on päättynyt.",
     "Avaa App Storessa",
     "Jaa lahja",
     "Linkki kopioitu",
     "Epävirallinen fanisovellus"
   ],
-  "fr-CA": [
-    "Nouveaux et anciens abonnés, profitez de 3 mois gratuits de Fellowship+ avec READ25 jusqu’au 31 décembre (HP). Aucun renouvellement automatique. Partagez le code!",
-    "Un cadeau pour les lecteurs",
-    "25 000 utilisations dans le monde",
-    "Ouvrir dans l’App Store",
-    "Partager le cadeau",
-    "Lien copié",
-    "Appli non officielle créée par des fans"
-  ],
-  "fr-FR": [
-    "Nouveaux et anciens abonnés, profitez de 3 mois de Fellowship+ offerts avec READ25 jusqu’au 31 décembre (PT). Sans renouvellement automatique. Faites passer le code !",
-    "Un cadeau pour les lecteurs",
-    "25 000 utilisations dans le monde",
+  "fr": [
+    "Cartes, arbres généalogiques et chronologies pour accompagner votre lecture. Indiquez où vous en êtes pour masquer la suite.",
+    "Télécharger l’app gratuite sans code",
+    "3 mois de Fellowship+ offerts",
+    "Accédez à tous les arbres généalogiques.",
+    "Utilisez le code avant la fin du 31 décembre (heure du Pacifique). L’abonnement prend fin automatiquement.",
+    "Pour les nouveaux abonnés et ceux dont l’abonnement a expiré.",
     "Ouvrir dans l’App Store",
     "Partager le cadeau",
     "Lien copié",
     "Appli non officielle créée par des fans"
   ],
   "he": [
-    "מתנה למנויים חדשים וחוזרים! 3 חודשים חינם ב־Fellowship+ עם הקוד READ25 עד 31 בדצמבר לפי שעון החוף המערבי בארה״ב. ללא חידוש אוטומטי. יש לכם מנוי? שתפו את הקוד!",
-    "מתנה לקוראים",
-    "25,000 מימושים ברחבי העולם",
+    "מפות, עצי משפחה וצירי זמן לקוראים. סמנו עד איפה קראתם כדי להסתיר ספוילרים.",
+    "הורדת האפליקציה בחינם ללא קוד",
+    "3 חודשים של Fellowship+ בחינם",
+    "קבלו גישה לכל עצי המשפחה.",
+    "למימוש עד 31 בדצמבר (שעון האוקיינוס השקט). המינוי מסתיים אוטומטית.",
+    "למנויים חדשים ולמי שהמינוי שלהם הסתיים.",
     "פתיחה ב־App Store",
     "שיתוף המתנה",
     "הקישור הועתק",
     "אפליקציית מעריצים לא רשמית"
   ],
   "hi": [
-    "नए और लौटने वाले सदस्यों के लिए तोहफ़ा! 31 दिसंबर (PT) तक READ25 से Fellowship+ के 3 महीने मुफ़्त। सदस्यता अपने आप नहीं बढ़ेगी। पहले से सदस्य हैं? कोड बाँटें!",
-    "पाठकों के लिए तोहफ़ा",
-    "दुनिया भर में 25,000 बार इस्तेमाल किया जा सकता है",
+    "पाठकों के लिए नक्शे, वंशवृक्ष और समयरेखाएँ। आगे की कहानी छिपाने के लिए बताएँ कि आपने कहाँ तक पढ़ा है।",
+    "बिना कोड के मुफ़्त ऐप डाउनलोड करें",
+    "3 महीने के लिए Fellowship+ मुफ़्त",
+    "सभी वंशवृक्ष देखें।",
+    "31 दिसंबर (PT) तक कोड इस्तेमाल करें। सदस्यता अपने आप खत्म हो जाएगी।",
+    "नए सदस्यों और उन लोगों के लिए जिनकी सदस्यता खत्म हो चुकी है।",
     "App Store में खोलें",
     "तोहफ़ा साझा करें",
     "लिंक कॉपी हो गया",
     "प्रशंसकों का बनाया अनौपचारिक ऐप"
   ],
   "hr": [
-    "Novi i bivši pretplatnici uz kod READ25 dobivaju 3 mjeseca usluge Fellowship+ besplatno do 31. 12. (PT). Bez automatske obnove. Već imate pretplatu? Podijelite kod!",
-    "Dar za čitatelje",
-    "25.000 iskorištavanja diljem svijeta",
+    "Karte, obiteljska stabla i vremenske crte za čitatelje. Označite dokle ste pročitali kako biste sakrili nastavak radnje.",
+    "Preuzmite besplatnu aplikaciju bez koda",
+    "3 mjeseca usluge Fellowship+ besplatno",
+    "Otključajte sva obiteljska stabla.",
+    "Iskoristite kod do 31. prosinca (PT). Pretplata završava automatski.",
+    "Za nove pretplatnike i one kojima je pretplata istekla.",
     "Otvori u App Storeu",
     "Podijeli dar",
     "Poveznica je kopirana",
     "Neslužbena aplikacija obožavatelja"
   ],
   "hu": [
-    "Új és korábbi előfizetőknek 3 hónap ingyenes Fellowship+ jár a READ25 kóddal december 31-ig (PT). Nincs automatikus megújítás. Már előfizettél? Add tovább a kódot!",
-    "Ajándék olvasóknak",
-    "Világszerte 25 000 beváltás",
+    "Térképek, családfák és idővonalak olvasóknak. Jelöld be, hol tartasz, hogy elrejtsd a spoilereket.",
+    "Az ingyenes app letöltése kód nélkül",
+    "3 hónap ingyenes Fellowship+",
+    "Az összes családfát megnyithatod.",
+    "Váltsd be december 31-ig (PT). Az előfizetés automatikusan véget ér.",
+    "Új előfizetőknek és azoknak, akiknek lejárt az előfizetésük.",
     "Megnyitás az App Store-ban",
     "Ajándék megosztása",
     "Link másolva",
     "Nem hivatalos rajongói app"
   ],
   "id": [
-    "Pelanggan baru dan yang masa langganannya sudah habis dapat 3 bulan gratis Fellowship+ dengan READ25 hingga 31 Desember (PT). Tanpa perpanjangan otomatis. Bagikan kode!",
-    "Hadiah untuk pembaca",
-    "25.000 penukaran di seluruh dunia",
+    "Peta, silsilah keluarga, dan linimasa untuk pembaca. Tandai sampai mana Anda membaca untuk menyembunyikan bocoran.",
+    "Unduh aplikasi gratis tanpa kode",
+    "Gratis Fellowship+ selama 3 bulan",
+    "Buka semua silsilah keluarga.",
+    "Tukarkan kode paling lambat 31 Desember (PT). Langganan berakhir otomatis.",
+    "Untuk pelanggan baru dan yang masa langganannya sudah berakhir.",
     "Buka di App Store",
     "Bagikan hadiah",
     "Tautan disalin",
     "Aplikasi penggemar tidak resmi"
   ],
   "it": [
-    "Per chi si abbona per la prima volta o ha un abbonamento scaduto, 3 mesi di Fellowship+ in regalo con READ25 fino al 31/12 (PT). Senza rinnovo automatico. Passaparola!",
-    "Un regalo per chi legge",
-    "25.000 riscatti in tutto il mondo",
+    "Mappe, alberi genealogici e cronologie per chi legge. Indica fin dove hai letto per nascondere le anticipazioni.",
+    "Scarica l’app gratis senza codice",
+    "3 mesi di Fellowship+ gratis",
+    "Sblocca tutti gli alberi genealogici.",
+    "Riscatta entro il 31 dicembre (PT). L’abbonamento termina da solo.",
+    "Per i nuovi abbonati e per chi ha un abbonamento già scaduto.",
     "Apri nell’App Store",
     "Condividi il regalo",
     "Link copiato",
     "App non ufficiale creata dai fan"
   ],
   "ja": [
-    "初めて登録する方と以前の登録期間が終了した方に、Fellowship+を3か月無料でプレゼント。12月31日（太平洋時間）までにプロフィールでコード「READ25」を入力してください。自動更新はありません。ご利用中の方は、ぜひお友達にコードをお知らせください。",
-    "読者の皆さまへ贈り物",
-    "全世界で先着25,000名",
+    "読書のお供に地図、家系図、年表を。読んだところを設定すると、その先のネタバレを隠せます。",
+    "コードなしで無料アプリをダウンロード",
+    "Fellowship+ が3か月無料",
+    "すべての家系図が開放されます。",
+    "12月31日（太平洋時間）までにコードを引き換えてください。期間終了後は自動的に終了します。",
+    "初めて登録する方と、以前の登録期間が終了した方が対象です。",
     "App Storeで開く",
     "ギフトを共有",
     "リンクをコピーしました",
     "非公式ファンアプリ"
   ],
   "ko": [
-    "신규 구독자와 구독이 만료된 분께 Fellowship+ 3개월을 선물합니다. 12월 31일(태평양 시간)까지 프로필에서 READ25를 입력하세요. 자동 갱신되지 않습니다. 이미 구독 중이라면 친구에게 코드를 전해 주세요!",
-    "독자를 위한 선물",
-    "전 세계 선착순 25,000명",
+    "독자를 위한 지도, 가계도, 연표를 만나 보세요. 읽은 곳을 설정하면 이후 내용이 가려집니다.",
+    "코드 없이 무료 앱 다운로드",
+    "Fellowship+ 3개월 무료",
+    "모든 가계도를 열어 보세요.",
+    "12월 31일(태평양 시간)까지 코드를 사용하세요. 구독은 자동으로 종료됩니다.",
+    "신규 구독자와 이전 구독이 만료된 분께 드립니다.",
     "App Store에서 열기",
     "선물 공유하기",
     "링크 복사 완료",
     "비공식 팬 앱"
   ],
   "ms": [
-    "Pelanggan baharu dan bekas pelanggan mendapat 3 bulan Fellowship+ percuma dengan READ25 hingga 31 Disember (PT). Tiada pembaharuan automatik. Kongsikan kod ini!",
-    "Hadiah untuk pembaca",
-    "25,000 penebusan di seluruh dunia",
+    "Peta, salasilah keluarga dan garis masa untuk pembaca. Tandakan setakat mana anda membaca untuk menyembunyikan jalan cerita seterusnya.",
+    "Muat turun aplikasi percuma tanpa kod",
+    "Fellowship+ percuma selama 3 bulan",
+    "Buka semua salasilah keluarga.",
+    "Tebus selewat-lewatnya 31 Disember (PT). Langganan tamat secara automatik.",
+    "Untuk pelanggan baharu dan mereka yang langganannya sudah tamat.",
     "Buka dalam App Store",
     "Kongsi hadiah",
     "Pautan disalin",
     "Aplikasi peminat tidak rasmi"
   ],
-  "nl-NL": [
-    "Nieuwe abonnees en oud-abonnees krijgen met READ25 t/m 31 december (PT) 3 maanden Fellowship+ cadeau. Geen automatische verlenging. Al abonnee? Geef de code door!",
-    "Een cadeautje voor lezers",
-    "Wereldwijd 25.000 keer beschikbaar",
+  "nl": [
+    "Kaarten, stambomen en tijdlijnen voor lezers. Geef aan hoe ver je bent om spoilers te verbergen.",
+    "Download de gratis app zonder code",
+    "3 maanden gratis Fellowship+",
+    "Ontgrendel alle stambomen.",
+    "Wissel de code uiterlijk 31 december (PT) in. Het abonnement stopt vanzelf.",
+    "Voor nieuwe abonnees en wie eerder een abonnement had dat inmiddels is afgelopen.",
     "Open in de App Store",
     "Deel het cadeau",
     "Link gekopieerd",
     "Onofficiële fanapp"
   ],
   "no": [
-    "Nye og tidligere abonnenter får 3 måneder gratis Fellowship+ med READ25 til og med 31. desember (PT). Ingen automatisk fornyelse. Abonnerer du? Del koden!",
-    "En gave til lesere",
-    "25 000 innløsninger verden over",
+    "Kart, slektstrær og tidslinjer for lesere. Angi hvor langt du har lest for å skjule spoilere.",
+    "Last ned appen gratis uten kode",
+    "3 måneder gratis med Fellowship+",
+    "Få tilgang til alle slektstrær.",
+    "Løs inn innen 31. desember (PT). Abonnementet avsluttes automatisk.",
+    "For nye og tidligere abonnenter.",
     "Åpne i App Store",
     "Del gaven",
     "Lenken er kopiert",
     "Uoffisiell fanapp"
   ],
   "pl": [
-    "Dla nowych i byłych subskrybentów 3 miesiące Fellowship+ w prezencie z kodem READ25 do 31 grudnia (PT). Bez automatycznego odnowienia. Masz subskrypcję? Podaj kod dalej!",
-    "Prezent dla czytelników",
-    "25 000 aktywacji na całym świecie",
+    "Mapy, drzewa genealogiczne i osie czasu dla czytelników. Zaznacz, gdzie jesteś w książce, aby ukryć spoilery.",
+    "Pobierz bezpłatną aplikację bez kodu",
+    "3 miesiące Fellowship+ za darmo",
+    "Odblokuj wszystkie drzewa genealogiczne.",
+    "Wykorzystaj kod do 31 grudnia (PT). Subskrypcja zakończy się automatycznie.",
+    "Dla nowych subskrybentów i osób, których subskrypcja wygasła.",
     "Otwórz w App Store",
     "Udostępnij prezent",
     "Skopiowano link",
     "Nieoficjalna aplikacja fanowska"
   ],
-  "pt-BR": [
-    "Para quem nunca assinou ou já teve uma assinatura, 3 meses grátis de Fellowship+ com READ25 até 31/12 (PT). Sem renovação automática. Já assina? Compartilhe o código!",
-    "Um presente para quem lê",
-    "25 mil resgates no mundo todo",
+  "pt": [
+    "Mapas, árvores genealógicas e linhas do tempo. Marque até onde leu para ocultar spoilers.",
+    "Baixe o app grátis sem código",
+    "3 meses de Fellowship+ grátis",
+    "Desbloqueie todas as árvores genealógicas.",
+    "Resgate até 31 de dezembro (PT). A assinatura termina automaticamente.",
+    "Para novos assinantes e quem já teve uma assinatura que terminou.",
     "Abrir na App Store",
     "Compartilhar o presente",
     "Link copiado",
     "App não oficial feito por fãs"
   ],
   "pt-PT": [
-    "Para novos e antigos assinantes, 3 meses de Fellowship+ grátis com READ25 até 31/12 (PT). Sem renovação automática. Já tem assinatura? Partilhe o código!",
-    "Uma prenda para quem lê",
-    "25 mil utilizações em todo o mundo",
+    "Mapas, árvores genealógicas e cronologias. Indique até onde leu para ocultar spoilers.",
+    "Descarregue a app grátis sem código",
+    "3 meses de Fellowship+ grátis",
+    "Desbloqueie todas as árvores genealógicas.",
+    "Resgate até 31 de dezembro (PT). A assinatura termina automaticamente.",
+    "Para novos assinantes e para quem já teve uma assinatura que terminou.",
     "Abrir na App Store",
     "Partilhar a prenda",
     "Ligação copiada",
     "App não oficial criada por fãs"
   ],
   "ro": [
-    "Abonații noi și cei cu abonamentul expirat primesc 3 luni de Fellowship+ gratuit cu READ25 până pe 31 decembrie (PT). Fără reînnoire automată. Dă codul mai departe!",
-    "Un cadou pentru cititori",
-    "25.000 de activări în întreaga lume",
+    "Hărți, arbori genealogici și cronologii pentru cititori. Marchează până unde ai citit ca să ascunzi ce urmează.",
+    "Descarcă aplicația gratuită fără cod",
+    "3 luni de Fellowship+ gratuit",
+    "Deblochează toți arborii genealogici.",
+    "Folosește codul până pe 31 decembrie (PT). Abonamentul se încheie automat.",
+    "Pentru abonații noi și cei al căror abonament a expirat.",
     "Deschide în App Store",
     "Distribuie cadoul",
     "Link copiat",
     "Aplicație neoficială creată de fani"
   ],
   "ru": [
-    "Для новых и бывших подписчиков — 3 месяца Fellowship+ в подарок по коду READ25 до 31 декабря включительно (PT). Без автопродления. Уже подписаны? Поделитесь кодом!",
-    "Подарок для читателей",
-    "25 000 активаций по всему миру",
+    "Карты, родословные и хронология событий для читателей. Отметьте, до какого места дочитали, чтобы скрыть спойлеры.",
+    "Скачать бесплатное приложение без кода",
+    "3 месяца Fellowship+ бесплатно",
+    "Откройте все родословные.",
+    "Активируйте код до 31 декабря включительно (PT). Подписка закончится автоматически.",
+    "Для новых подписчиков и тех, у кого подписка уже закончилась.",
     "Открыть в App Store",
     "Поделиться подарком",
     "Ссылка скопирована",
     "Неофициальное приложение для поклонников"
   ],
   "sk": [
-    "Noví aj bývalí predplatitelia získajú s kódom READ25 3 mesiace Fellowship+ zadarmo do 31. 12. (PT). Bez automatického obnovenia. Máte predplatné? Zdieľajte kód!",
-    "Darček pre čitateľov",
-    "25 000 uplatnení na celom svete",
+    "Mapy, rodokmene a časové osi pre čitateľov. Označte, kam ste dočítali, a skryte spojlery.",
+    "Stiahnuť aplikáciu zadarmo bez kódu",
+    "3 mesiace Fellowship+ zadarmo",
+    "Odomknite všetky rodokmene.",
+    "Kód uplatnite do 31. decembra (PT). Predplatné sa skončí automaticky.",
+    "Pre nových predplatiteľov a tých, ktorým predplatné vypršalo.",
     "Otvoriť v App Store",
     "Zdieľať darček",
     "Odkaz sa skopíroval",
     "Neoficiálna fanúšikovská aplikácia"
   ],
   "sv": [
-    "Nya och tidigare prenumeranter får 3 månader med Fellowship+ gratis med READ25 till och med 31 december (PT). Ingen automatisk förnyelse. Prenumererar du? Dela koden!",
-    "En gåva till läsare",
-    "25 000 inlösningar i hela världen",
+    "Kartor, släktträd och tidslinjer för läsare. Ange hur långt du har läst för att dölja spoilers.",
+    "Hämta appen gratis utan kod",
+    "3 månader med Fellowship+ gratis",
+    "Lås upp alla släktträd.",
+    "Lös in senast 31 december (PT). Prenumerationen avslutas automatiskt.",
+    "För nya och tidigare prenumeranter.",
     "Öppna i App Store",
     "Dela gåvan",
     "Länken kopierad",
     "Inofficiell fanapp"
   ],
   "th": [
-    "สมาชิกใหม่และผู้ที่หมดอายุสมาชิกแล้ว รับ Fellowship+ ฟรี 3 เดือนด้วยรหัส READ25 ถึง 31 ธ.ค. (เวลาแปซิฟิก) ไม่มีการต่ออายุอัตโนมัติ แชร์รหัสให้เพื่อนได้เลย!",
-    "ของขวัญสำหรับนักอ่าน",
-    "จำกัด 25,000 สิทธิ์ทั่วโลก",
+    "แผนที่ ผังตระกูล และเส้นเวลาสำหรับนักอ่าน ระบุว่าอ่านถึงไหนเพื่อซ่อนเนื้อหาที่ยังไม่ได้อ่าน",
+    "ดาวน์โหลดแอปฟรีโดยไม่ต้องใช้รหัส",
+    "ใช้ Fellowship+ ฟรี 3 เดือน",
+    "ปลดล็อกผังตระกูลทั้งหมด",
+    "ใช้รหัสภายใน 31 ธันวาคม (PT) การสมัครจะสิ้นสุดโดยอัตโนมัติ",
+    "สำหรับสมาชิกใหม่และผู้ที่หมดอายุสมาชิกแล้ว",
     "เปิดใน App Store",
     "แชร์ของขวัญ",
     "คัดลอกลิงก์แล้ว",
     "แอปแฟนคลับที่ไม่เป็นทางการ"
   ],
   "tr": [
-    "İlk kez abone olanlara ve aboneliği sona erenlere 31 Aralık (PT) dâhil READ25 ile 3 ay Fellowship+ hediye. Otomatik yenileme yok. Aboneysen kodu paylaş!",
-    "Okurlara bir hediye",
-    "Dünya genelinde 25.000 kişiyle sınırlı",
+    "Okurlar için haritalar, soy ağaçları ve zaman çizelgeleri. Okuduğunuz yeri işaretleyin, sonrasında olanlar gizlensin.",
+    "Ücretsiz uygulamayı kod kullanmadan indirin",
+    "3 ay ücretsiz Fellowship+",
+    "Tüm soy ağaçlarının kilidini açın.",
+    "Kodu 31 Aralık sonuna kadar (Pasifik saati) kullanın. Abonelik kendiliğinden sona erer.",
+    "Yeni aboneler ve önceki aboneliği sona erenler için.",
     "App Store’da aç",
     "Hediyeyi paylaş",
     "Bağlantı kopyalandı",
     "Resmî olmayan hayran uygulaması"
   ],
   "uk": [
-    "Новим і колишнім підписникам даруємо 3 місяці Fellowship+ за кодом READ25 до 31 грудня включно (PT). Без автоматичного поновлення. Уже маєте підписку? Поділіться кодом!",
-    "Подарунок для читачів",
-    "25 000 активацій у всьому світі",
+    "Карти, родоводи й хронологія подій для читачів. Позначте, доки дочитали, щоб приховати спойлери.",
+    "Завантажити безкоштовний застосунок без коду",
+    "3 місяці Fellowship+ безкоштовно",
+    "Відкрийте всі родоводи.",
+    "Активуйте код до 31 грудня включно (PT). Підписка завершиться автоматично.",
+    "Для нових підписників і тих, чия підписка вже закінчилася.",
     "Відкрити в App Store",
     "Поділитися подарунком",
     "Посилання скопійовано",
     "Неофіційний застосунок для шанувальників"
   ],
   "vi": [
-    "Người đăng ký mới hoặc đã hết hạn được tặng 3 tháng Fellowship+ với mã READ25 đến hết 31/12 (giờ Thái Bình Dương). Không tự động gia hạn. Hãy chia sẻ mã này!",
-    "Món quà dành cho độc giả",
-    "25.000 lượt đổi mã trên toàn thế giới",
+    "Bản đồ, gia phả và dòng thời gian cho độc giả. Đánh dấu chỗ bạn đã đọc đến để ẩn diễn biến tiếp theo.",
+    "Tải ứng dụng miễn phí không cần mã",
+    "Miễn phí Fellowship+ trong 3 tháng",
+    "Mở khóa tất cả gia phả.",
+    "Đổi mã chậm nhất vào ngày 31 tháng 12 (giờ Thái Bình Dương). Gói đăng ký sẽ tự kết thúc.",
+    "Dành cho người đăng ký mới và người đã hết hạn đăng ký.",
     "Mở trong App Store",
     "Chia sẻ món quà",
     "Đã sao chép liên kết",
     "Ứng dụng không chính thức của người hâm mộ"
   ],
   "zh-Hans": [
-    "首次订阅和订阅已到期的读者，可在 12 月 31 日（太平洋时间）结束前打开个人资料页，使用兑换码 READ25 免费畅享 3 个月 Fellowship+。不会自动续订。正在订阅？把这份礼物分享给朋友吧！",
-    "送给读者的礼物",
-    "全球限量 25,000 份",
+    "读书时随手查地图、家谱和时间线。设置阅读进度，隐藏后续剧情。",
+    "无需兑换码，免费下载应用",
+    "免费使用 Fellowship+ 3 个月",
+    "解锁全部家谱。",
+    "请于 12 月 31 日（太平洋时间）结束前兑换。订阅到期自动结束。",
+    "仅限新订阅者和订阅已到期的用户。",
     "在 App Store 中打开",
     "分享礼物",
     "链接已复制",
     "非官方粉丝应用"
   ],
   "zh-Hant": [
-    "首次訂閱或訂閱已到期的讀者，於 12 月 31 日（太平洋時間）結束前在個人檔案輸入兌換碼 READ25，即可免費使用 Fellowship+ 3 個月。不會自動續訂。已訂閱嗎？把這份禮物分享給朋友吧！",
-    "送給讀者的禮物",
-    "全球限量 25,000 份",
+    "閱讀時隨手查地圖、家譜和時間軸。設定閱讀進度，隱藏後續劇情。",
+    "無須兌換碼，免費下載 App",
+    "免費使用 Fellowship+ 3 個月",
+    "解鎖所有家譜。",
+    "請於 12 月 31 日（太平洋時間）結束前兌換。訂閱到期自動結束。",
+    "僅限新訂閱者及訂閱已到期的使用者。",
     "在 App Store 開啟",
     "分享禮物",
     "已複製連結",
@@ -344,36 +425,24 @@
   const base = lang.split("-")[0];
   const locale = messages[lang] ? lang :
     base === "zh" ? (/Hant|TW|HK|MO/.test(lang) ? "zh-Hant" : "zh-Hans") :
-    base === "nb" || base === "nn" ? "no" :
-    Object.keys(messages).find(key => key.split("-")[0] === base);
+    base === "nb" || base === "nn" ? "no" : base;
   let copied = "Link copied", copy = "Copy the gift link";
-  if (locale) {
-    const [text, title, limit, action, send, done, unofficial] = messages[locale];
-    gift.lang = locale;
-    gift.dir = ["he","ar"].includes(base) ? "rtl" : "ltr";
+  if (messages[locale]) {
+    const scope = closed ? document.documentElement : gift;
+    scope.lang = locale;
+    scope.dir = ["he","ar"].includes(base) ? "rtl" : "ltr";
+    const [about, download, deal, plus, date, rules, action, send, done, unofficial] = messages[locale];
+    for (const [key, value] of Object.entries({about, download, deal, plus, date, rules})) {
+      scope.querySelector("." + key).textContent = value.replace("Fellowship+", "\u2066Fellowship+\u2069");
+    }
     if (closed) {
-      document.documentElement.lang = locale;
-      document.documentElement.dir = gift.dir;
-      document.title = title + " · Fellowship+";
-      gift.querySelector(".label").textContent = title;
-      gift.querySelector("h1").textContent = "Fellowship+";
-      gift.querySelector("h1").dir = "ltr";
-      gift.querySelector("h1 + p").textContent = text;
-      gift.querySelector("h1 + p + p").textContent = limit;
-      gift.querySelector(".claim").textContent = action;
-      gift.querySelector(".small").textContent = "READ25";
-      gift.querySelector("img").alt = "QR · READ25";
+      document.title = "Middle-earth Explorer · " + deal;
+      document.querySelector(".reader").hidden = true;
+      gift.querySelector(".claim span").textContent = action;
       document.querySelector("footer a").textContent = unofficial;
-      const button = gift.querySelector("button");
-      button.parentNode.replaceChildren(button);
-      button.textContent = send;
+      gift.querySelector("button").textContent = send;
       copied = done;
       copy = send;
-    } else {
-      const link = gift.querySelector("a");
-      const heading = link.querySelector("strong");
-      heading.textContent = title;
-      link.replaceChildren(heading, document.createElement("br"), text, " ↗");
     }
   }
 

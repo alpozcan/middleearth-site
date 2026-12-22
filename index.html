@@ -6,6 +6,20 @@
   <title>Middle-earth Explorer — Interactive Tolkien Map & Timeline</title>
   <meta name="description" content="Explore Middle-earth with an interactive map, 90+ events, 10 quest timelines, and 26 character profiles. Free to download, works offline, no tracking.">
   <link rel="canonical" href="https://alpozcan.github.io/middleearth-site/">
+    <!-- READ25 preview -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Middle-earth Explorer · 3 months of Fellowship+ free">
+<meta property="og:description" content="Free reading companion with maps, family trees and timelines. Hide spoilers as you read. Claim by 31 December. No automatic renewal.">
+<meta property="og:image" content="https://alpozcan.github.io/middleearth-site/gift-social.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Middle-earth Explorer · 3 months of Fellowship+ free">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Middle-earth Explorer · 3 months of Fellowship+ free">
+<meta name="twitter:description" content="Free reading companion with maps, family trees and timelines. Hide spoilers as you read. Claim by 31 December. No automatic renewal.">
+<meta name="twitter:image" content="https://alpozcan.github.io/middleearth-site/gift-social.jpg">
+    <!-- READ25 preview end -->
   <style>
     :root {
       --gold: #c9a84c;
@@ -150,13 +164,34 @@
 
   <section class="hero">
     <!-- READ25 begin -->
-    <aside id="read25" style="border-block:1px solid #aa9257;padding:1rem;margin-bottom:2rem;max-width:38rem;background:#182a1f">
-      <a href="gift.html" style="display:block;color:#f5f0e1">
-        <strong style="font-size:1.25rem;color:#f3d28e">✧ A reader’s gift · 3 months of Fellowship+ free ✧</strong><br>
-        For new and returning subscribers through December 31, 2026 (Pacific time). No automatic renewal.<br>
-        <span style="color:#f3d28e;text-decoration:underline">See the gift and share READ25 →</span>
+    <style>
+      #read25 {width:min(100%,42rem);overflow-wrap:anywhere;line-height:1.4;margin-bottom:1.25rem}
+      #read25 h1 {font-size:clamp(1.6rem,6vw,3rem);margin:0;letter-spacing:0}
+      #read25 .about {font-size:1.15rem;margin:.5rem auto;text-wrap:balance}
+      #read25 .download {color:#f3d28e;text-decoration:underline}
+      #read25 .banner {display:block;border-block:1px solid #aa9257;padding:1rem .5rem;margin-top:1.25rem;background:#182a1f;color:#faf1d8}
+      #read25 .deal {color:#f3d28e;font-weight:400;font-size:clamp(1.3rem,5vw,1.55rem);margin:0 0 .4rem;letter-spacing:0;text-wrap:balance}
+      #read25 .rules {font: .83rem/1.5 system-ui;color:#c5d5c9;margin:.4rem auto}
+      #read25 .banner strong {color:#f3d28e;text-decoration:underline}
+      #read25:not([hidden]) ~ :is(h1,.subtitle) {display:none}
+      @media(max-width:600px) {
+        nav {flex-direction:column;padding:.6rem}
+        .hero {padding-inline:1rem}
+      }
+    </style>
+    <div id="read25">
+      <img src="gift-icon.jpg" alt="" width="68" height="68" style="border-radius:23%">
+      <h1 dir="ltr">Middle-earth Explorer</h1>
+      <p class="about">Maps, family trees and timelines for readers. Set your reading progress to hide spoilers.</p>
+<a class="download" href="https://apps.apple.com/app/middle-earth-explorer/id6759880971">Download the free app without a code</a>
+      <a class="banner" href="gift.html">
+        <h2 class="deal">3 months of Fellowship+ free</h2>
+<p class="plus">Unlock all family trees.</p>
+<p class="date">Redeem by 31 December (PT). Ends automatically.</p>
+<p class="rules">For new subscribers and those whose subscription has ended.</p>
+        <strong><bdi>READ25 ↗</bdi></strong>
       </a>
-    </aside>
+    </div>
     <script src="gift.js"></script>
     <!-- READ25 end -->
     <h1>Middle-earth Explorer</h1>
